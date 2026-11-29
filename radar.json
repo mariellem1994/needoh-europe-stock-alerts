@@ -1,5 +1,5 @@
 {
-  "last_checked": "28 Nov 2026, 22:40",
+  "last_checked": "29 Nov 2026, 03:42",
   "shops": [
     {
       "name": "Cogs Toys & Games",
@@ -447,6 +447,18 @@
       "country": "🇳🇱 Netherlands",
       "products": [
         {
+          "name": "NeeDoh Peace O Cake assorted",
+          "url": "https://www.proshop.nl/Kleine-cadeautjes-voor-kinderen/NeeDoh-Peace-O-Cake-assorted/3452275",
+          "status": "unknown",
+          "last_confirmed_status": "in_stock"
+        },
+        {
+          "name": "NeeDoh Candy Swirl Nice Cube CDU",
+          "url": "https://www.proshop.nl/Kleine-cadeautjes-voor-kinderen/NeeDoh-Candy-Swirl-Nice-Cube-CDU/3452272",
+          "status": "unknown",
+          "last_confirmed_status": "out_of_stock"
+        },
+        {
           "name": "NeeDoh Jelly Hops",
           "url": "https://www.proshop.nl/Kleine-cadeautjes-voor-kinderen/NeeDoh-Jelly-Hops-assorted/3411633",
           "status": "unknown"
@@ -492,18 +504,6 @@
           "last_confirmed_status": "out_of_stock"
         },
         {
-          "name": "NeeDoh Peace O Cake assorted",
-          "url": "https://www.proshop.nl/Kleine-cadeautjes-voor-kinderen/NeeDoh-Peace-O-Cake-assorted/3452275",
-          "status": "unknown",
-          "last_confirmed_status": "in_stock"
-        },
-        {
-          "name": "NeeDoh Candy Swirl Nice Cube CDU",
-          "url": "https://www.proshop.nl/Kleine-cadeautjes-voor-kinderen/NeeDoh-Candy-Swirl-Nice-Cube-CDU/3452272",
-          "status": "unknown",
-          "last_confirmed_status": "out_of_stock"
-        },
-        {
           "name": "NeeDoh Dream Drop 1-pack - assorted This drop-shaped sensory toy is filled with shimmering gel filling that you can squeeze and squish. It comes with a holder where you can place t",
           "url": "https://www.proshop.nl/Kleine-cadeautjes-voor-kinderen/NeeDoh-Dream-Drop-1-pack-assorted/3412033",
           "status": "unknown",
@@ -536,7 +536,7 @@
         {
           "name": "NeeDoh Glow In The Dark 1pk assorted",
           "url": "https://www.proshop.nl/Kleine-cadeautjes-voor-kinderen/NeeDoh-Glow-In-The-Dark-1pk-assorted/3412031",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -595,7 +595,7 @@
         {
           "name": "NeeDoh Niceberg Glitter & Glow Niceberg Glitter & Glow fra Needoh – magisk klem, stræk og sjov! Klem mig! Kram mig! Jeg vender altid tilbage til min form og giver en uimodståelig, ",
           "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Niceberg-Glitter-Glow/3456451",
-          "status": "unknown",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -685,7 +685,7 @@
         {
           "name": "NeeDoh Nice Cream Cone assorted",
           "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Nice-Cream-Cone-assorted/3452278",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -790,7 +790,7 @@
         {
           "name": "NeeDoh Color Change Cube assorted",
           "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Color-Change-Cube-assorted/3411629",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -1497,12 +1497,6 @@
           "last_confirmed_status": "in_stock"
         },
         {
-          "name": "NeeDoh needoh by schylling needoh glowy ghost stress ball syndwgg26",
-          "url": "https://misslemonade.pl/en/toys-and-hobbies/toys-for-kids/sensory-toys/needoh-by-schylling-needoh-glowy-ghost-stress-ball-syndwgg26.html",
-          "status": "in_stock",
-          "last_confirmed_status": "in_stock"
-        },
-        {
           "name": "NeeDoh needoh by schylling needoh sploot splat stress ball sysplnd",
           "url": "https://misslemonade.pl/en/toys-and-hobbies/toys-for-kids/sensory-toys/needoh-by-schylling-needoh-sploot-splat-stress-ball-sysplnd.html",
           "status": "in_stock",
@@ -1751,6 +1745,12 @@
         {
           "name": "NeeDoh needoh by schylling needoh panic pete stress ball syndppst",
           "url": "https://misslemonade.pl/en/toys-and-hobbies/toys-for-kids/sensory-toys/needoh-by-schylling-needoh-panic-pete-stress-ball-syndppst.html",
+          "status": "out_of_stock",
+          "last_confirmed_status": "out_of_stock"
+        },
+        {
+          "name": "NeeDoh needoh by schylling needoh glowy ghost stress ball syndwgg26",
+          "url": "https://misslemonade.pl/en/toys-and-hobbies/toys-for-kids/sensory-toys/needoh-by-schylling-needoh-glowy-ghost-stress-ball-syndwgg26.html",
           "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
@@ -2897,7 +2897,7 @@
         {
           "name": "NEEDOH - GLITTER & GLOW NICE CUBE (Keine Auswahl möglich)",
           "url": "https://www.mueller.de/p/needoh-glitter-glow-nice-cube-keine-auswahl-moeglich-PPN3178003/",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -3421,79 +3421,79 @@
       "country": "🇫🇮 Finland",
       "products": [
         {
-          "name": "Needoh groovy fruit 8.95 EUR 8,95 €",
+          "name": "Needoh groovy fruit 8,95 €",
           "url": "https://lelupartanen.fi/59132/needoh-groovy-fruit",
           "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
-          "name": "Needoh dohnut 8.95 EUR 8,95 €",
+          "name": "Needoh dohnut 8,95 €",
           "url": "https://lelupartanen.fi/59497/needoh-dohnut",
           "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
-          "name": "Needoh booper 5.95 EUR 5,95 € 8,95 €",
+          "name": "Needoh booper 5,95 € 8,95 €",
           "url": "https://lelupartanen.fi/63438/needoh-booper",
           "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
-          "name": "Needoh color changing 4.95 EUR 4,95 €",
+          "name": "Needoh color changing 4,95 €",
           "url": "https://lelupartanen.fi/68983/needoh-color-changing",
           "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
-          "name": "Needoh squeeze hearts 4.95 EUR 4,95 € 7,95 €",
+          "name": "Needoh squeeze hearts 4,95 € 7,95 €",
           "url": "https://lelupartanen.fi/68987/needoh-squeeze-hearts",
           "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
-          "name": "Needoh marbleez 5.95 EUR 5,95 €",
+          "name": "Needoh marbleez 5,95 €",
           "url": "https://lelupartanen.fi/69144/needoh-marbleez",
           "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
-          "name": "Needoh shaggy 4.95 EUR 4,95 €",
+          "name": "Needoh shaggy 4,95 €",
           "url": "https://lelupartanen.fi/70678/needoh-shaggy",
           "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
-          "name": "Needoh dohnut holes teenie 8.95 EUR 8,95 €",
+          "name": "Needoh dohnut holes teenie 8,95 €",
           "url": "https://lelupartanen.fi/72709/needoh-dohnut-holes-teenie",
           "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
-          "name": "Needoh hot shots football 5.95 EUR 5,95 €",
+          "name": "Needoh hot shots football 5,95 €",
           "url": "https://lelupartanen.fi/74525/needoh-hot-shots-football-",
           "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
-          "name": "Needoh teenie single 2.95 EUR 2,95 €",
+          "name": "Needoh teenie single 2,95 €",
           "url": "https://lelupartanen.fi/77313/needoh-teenie-single",
           "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
-          "name": "Needoh polar glow penguin 9.95 EUR 9,95 €",
+          "name": "Needoh polar glow penguin 9,95 €",
           "url": "https://lelupartanen.fi/82358/needoh-polar-glow-penguin-",
           "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
-          "name": "Needoh mello mallo 5.95 EUR 5,95 €",
+          "name": "Needoh mello mallo 5,95 €",
           "url": "https://lelupartanen.fi/82359/needoh-mello-mallo-",
           "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
-          "name": "Needoh cool kittens 4 pac 9.95 EUR 9,95 €",
+          "name": "Needoh cool kittens 4 pac 9,95 €",
           "url": "https://lelupartanen.fi/88318/needoh-cool-kittens-4-pac",
           "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
@@ -3609,7 +3609,7 @@
         {
           "name": "NeeDoh Polar Glow Penguin (EAN 0019649508433)",
           "url": "https://carturesti.ro/jucarii/jucarie-antistres-reflectorizanta-pinguin-3-culori-pret-pe-bucata-4900197246",
-          "status": "unknown",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -3621,13 +3621,13 @@
         {
           "name": "jucarie antistres needoh nice cube mai multe culori pret pe bucata 3968616035",
           "url": "https://carturesti.ro/jucarii/jucarie-antistres-needoh-nice-cube-mai-multe-culori-pret-pe-bucata-3968616035",
-          "status": "unknown",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "set jucarii anti stress needoh mingi de fotbal 3 culori pret pe bucata 4737410753",
           "url": "https://carturesti.ro/jucarii/set-jucarii-anti-stress-needoh-mingi-de-fotbal-3-culori-pret-pe-bucata-4737410753",
-          "status": "unknown",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -3639,13 +3639,13 @@
         {
           "name": "set 3 jucarii antistres needoh fructe 4187049339",
           "url": "https://carturesti.ro/jucarii/set-3-jucarii-antistres-needoh-fructe-4187049339",
-          "status": "unknown",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "jucarie antistres nee doh atomic 3 culori pret pe bucata 2073208229",
           "url": "https://carturesti.ro/jucarii/jucarie-antistres-nee-doh-atomic-3-culori-pret-pe-bucata-2073208229",
-          "status": "unknown",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         }
       ]
@@ -8039,15 +8039,15 @@
       "country": "🇵🇱 Poland",
       "products": [
         {
-          "name": "NeeDoh gniotek sensoryczny schylling kostka lodu nice cube needoh niebieski",
+          "name": "Gniotek sensoryczny Schylling kostka lodu Nice Cube NeeDoh Niebieski",
           "url": "https://zabawkaiwyprawka.pl/produkt/gniotek-sensoryczny-schylling-kostka-lodu-nice-cube-needoh-niebieski",
-          "status": "error",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "Gniotek sensoryczny Schylling kostka lodu Nice Cube NeeDoh Różowy",
           "url": "https://zabawkaiwyprawka.pl/produkt/gniotek-sensoryczny-schylling-kostka-lodu-nice-cube-needoh-rozowy",
-          "status": "error",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         }
       ]
