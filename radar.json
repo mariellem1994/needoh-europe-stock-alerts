@@ -1,5 +1,5 @@
 {
-  "last_checked": "02 Dec 2026, 10:41",
+  "last_checked": "03 Dec 2026, 13:09",
   "shops": [
     {
       "name": "Cogs Toys & Games",
@@ -192,12 +192,6 @@
           "last_confirmed_status": "out_of_stock"
         },
         {
-          "name": "NeeDoh Gumdrop",
-          "url": "https://www.cogstoysandgames.ie/products/copy-of-colour-changing-nee-doh",
-          "status": "out_of_stock",
-          "last_confirmed_status": "out_of_stock"
-        },
-        {
           "name": "Nice Cube Needoh",
           "url": "https://www.cogstoysandgames.ie/products/nice-cube-needoh",
           "status": "out_of_stock",
@@ -213,6 +207,12 @@
           "name": "Colour Changing Nee Doh",
           "url": "https://www.cogstoysandgames.ie/products/colour-changing-nee-doh",
           "status": "out_of_stock",
+          "last_confirmed_status": "out_of_stock"
+        },
+        {
+          "name": "NeeDoh Gumdrop",
+          "url": "https://www.cogstoysandgames.ie/products/copy-of-colour-changing-nee-doh",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -455,8 +455,8 @@
         {
           "name": "NeeDoh Candy Swirl Nice Cube CDU",
           "url": "https://www.proshop.nl/Kleine-cadeautjes-voor-kinderen/NeeDoh-Candy-Swirl-Nice-Cube-CDU/3452272",
-          "status": "unknown",
-          "last_confirmed_status": "out_of_stock"
+          "status": "in_stock",
+          "last_confirmed_status": "in_stock"
         },
         {
           "name": "NeeDoh Jelly Squish assorted",
@@ -511,13 +511,13 @@
         {
           "name": "NeeDoh Dream Drop 1-pack - assorted This drop-shaped sensory toy is filled with shimmering gel filling that you can squeeze and squish. It comes with a holder where you can place t",
           "url": "https://www.proshop.nl/Kleine-cadeautjes-voor-kinderen/NeeDoh-Dream-Drop-1-pack-assorted/3412033",
-          "status": "unknown",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "NeeDoh Gumdrop assorted NeeDoh Gumdrop is doh-licious. Non-edible gummy with a super squishy texture. Gumdrop is oversized and provides a new tactile experience when squeezed. Avai",
           "url": "https://www.proshop.nl/Kleine-cadeautjes-voor-kinderen/NeeDoh-Gumdrop-assorted/3365103",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -594,7 +594,7 @@
         {
           "name": "NeeDoh Gumdrop assorted NeeDoh Gumdrop er det doh-lectable. ej-spiselige vingummi med det superfaste squish. Gumdrop har form som en vingummi i overstørrelse og giver dig en ny fas",
           "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Gumdrop-assorted/3365103",
-          "status": "unknown",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -606,13 +606,13 @@
         {
           "name": "NeeDoh Fuzz Ball Wild Cats - assorted Fuzz Ball Wild Cats NEEDOH® er tekstureret og giver en pels-blød squishy oplevelse. Den kombinerer den velkendte squishy med ultra-bløde overf",
           "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Fuzz-Ball-Wild-Cats-assorted/3452468",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "NeeDoh Puff Puff Puff Puff fra NEEDOH® er en helt ny squishy. som giver følelsen af en sky. Den superbløde tekstur giver en beroglignede klemme oplevelse. mens glimmer...",
           "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Puff-Puff/3452465",
-          "status": "unknown",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -630,7 +630,7 @@
         {
           "name": "NeeDoh Fuzz Ball Critters - assorted Fuzz Ball Critters fra NEEDOH® er søde. pelsede smådyr. du kan klemme og kramme. Med NEEDOH®’s signatur Fuzz Ball-tekstur og fyldt med den lækr",
           "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Fuzz-Ball-Critters-assorted/3452469",
-          "status": "unknown",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -642,13 +642,13 @@
         {
           "name": "NeeDoh Niceberg Swirl - assorted Squishy terning-fidgetlegetøj med en hvirvlende marmoreffekt",
           "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Niceberg-Swirl-assorted/3411630",
-          "status": "unknown",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "NeeDoh Peace O Cake assorted",
           "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Peace-O-Cake-assorted/3452275",
-          "status": "unknown",
+          "status": "in_stock",
           "last_confirmed_status": "in_stock"
         },
         {
@@ -708,7 +708,7 @@
         {
           "name": "NeeDoh Squeeza",
           "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Squeeza/3452276",
-          "status": "unknown",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -791,7 +791,7 @@
         {
           "name": "NeeDoh Squeeza CDU",
           "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Squeeza-CDU/3452276",
-          "status": "unknown",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -933,12 +933,6 @@
         {
           "name": "Schylling NeeDoh Barvu měnící antistresový míček",
           "url": "https://www.dvedeti.cz/schylling-barvu-menici-antistresovy-micek-needoh-1-ks",
-          "status": "out_of_stock",
-          "last_confirmed_status": "out_of_stock"
-        },
-        {
-          "name": "Schylling NeeDoh Mačkací fotbalový míček",
-          "url": "https://www.dvedeti.cz/schylling-needoh-mackaci-fotbalovy-micek-1-ks",
           "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
@@ -1107,6 +1101,12 @@
         {
           "name": "Schylling NeeDoh Mačkací duch svítící ve tmě",
           "url": "https://www.dvedeti.cz/schylling-needoh-mackaci-duch-svitici-ve-tme",
+          "status": "out_of_stock",
+          "last_confirmed_status": "out_of_stock"
+        },
+        {
+          "name": "Schylling NeeDoh Mačkací fotbalový míček",
+          "url": "https://www.dvedeti.cz/schylling-needoh-mackaci-fotbalovy-micek-1-ks",
           "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
@@ -1498,12 +1498,6 @@
           "status": "unknown"
         },
         {
-          "name": "NeeDoh needoh by schylling needoh advent calendar 2026 sysqmac26",
-          "url": "https://misslemonade.pl/en/home-design/decor/christmas-decorations-advent-calendars/needoh-by-schylling-needoh-advent-calendar-2026-sysqmac26.html",
-          "status": "in_stock",
-          "last_confirmed_status": "in_stock"
-        },
-        {
           "name": "NeeDoh needoh by schylling needoh sploot splat stress ball sysplnd",
           "url": "https://misslemonade.pl/en/toys-and-hobbies/toys-for-kids/sensory-toys/needoh-by-schylling-needoh-sploot-splat-stress-ball-sysplnd.html",
           "status": "in_stock",
@@ -1524,6 +1518,12 @@
         {
           "name": "NeeDoh needoh by schylling needoh baby boos squishy ghost syndwbb26",
           "url": "https://misslemonade.pl/en/toys-and-hobbies/toys-for-kids/sensory-toys/needoh-by-schylling-needoh-baby-boos-squishy-ghost-syndwbb26.html",
+          "status": "out_of_stock",
+          "last_confirmed_status": "out_of_stock"
+        },
+        {
+          "name": "NeeDoh needoh by schylling needoh advent calendar 2026 sysqmac26",
+          "url": "https://misslemonade.pl/en/home-design/decor/christmas-decorations-advent-calendars/needoh-by-schylling-needoh-advent-calendar-2026-sysqmac26.html",
           "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
@@ -2104,14 +2104,14 @@
         {
           "name": "Needoh - Niceberg",
           "url": "https://kenblack.ie/products/needoh-niceberg",
-          "status": "out_of_stock",
-          "last_confirmed_status": "out_of_stock"
+          "status": "in_stock",
+          "last_confirmed_status": "in_stock"
         },
         {
           "name": "Needoh - Dream Drop",
           "url": "https://kenblack.ie/products/needoh-dream-drop",
-          "status": "out_of_stock",
-          "last_confirmed_status": "out_of_stock"
+          "status": "in_stock",
+          "last_confirmed_status": "in_stock"
         },
         {
           "name": "Needoh - Gumdrop",
@@ -2898,12 +2898,6 @@
         {
           "name": "Needoh Nice Cube sortiert (Keine Auswahl möglich)",
           "url": "https://www.mueller.de/p/needoh-nice-cube-sortiert-keine-auswahl-moeglich-PPN3187268/",
-          "status": "unknown",
-          "last_confirmed_status": "out_of_stock"
-        },
-        {
-          "name": "NEEDOH - GLITTER & GLOW NICE CUBE (Keine Auswahl möglich)",
-          "url": "https://www.mueller.de/p/needoh-glitter-glow-nice-cube-keine-auswahl-moeglich-PPN3178003/",
           "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
@@ -2914,8 +2908,20 @@
           "last_confirmed_status": "out_of_stock"
         },
         {
+          "name": "NEEDOH - GLITTER & GLOW NICE CUBE (Keine Auswahl möglich)",
+          "url": "https://www.mueller.de/p/needoh-glitter-glow-nice-cube-keine-auswahl-moeglich-PPN3178003/",
+          "status": "out_of_stock",
+          "last_confirmed_status": "out_of_stock"
+        },
+        {
           "name": "Needoh - 4 Pack",
           "url": "https://www.mueller.de/p/needoh-4-pack-PPN3187270/",
+          "status": "out_of_stock",
+          "last_confirmed_status": "out_of_stock"
+        },
+        {
+          "name": "NEEDOH - GUMDROP (Keine Auswahl möglich)",
+          "url": "https://www.mueller.de/p/needoh-gumdrop-keine-auswahl-moeglich-PPN3178000/",
           "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
@@ -2929,12 +2935,6 @@
           "name": "NEEDOH - FUZZ BALL WONDER WAVES (Keine Auswahl möglich)",
           "url": "https://www.mueller.de/p/needoh-fuzz-ball-wonder-waves-keine-auswahl-moeglich-PPN3178005/",
           "status": "out_of_stock",
-          "last_confirmed_status": "out_of_stock"
-        },
-        {
-          "name": "NEEDOH - GUMDROP (Keine Auswahl möglich)",
-          "url": "https://www.mueller.de/p/needoh-gumdrop-keine-auswahl-moeglich-PPN3178000/",
-          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -3675,7 +3675,7 @@
         {
           "name": "jucarie antistres nee doh atomic 3 culori pret pe bucata 2073208229",
           "url": "https://carturesti.ro/jucarii/jucarie-antistres-nee-doh-atomic-3-culori-pret-pe-bucata-2073208229",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         }
       ]
@@ -5150,8 +5150,8 @@
         {
           "name": "JUKUPOP Stocking Filler Bundle – Includes NeeDoh & 4 More Sensory Toys",
           "url": "https://jukupop.com/products/jukupop-stocking-filler-bundle-includes-needoh-4-more-sensory-toys",
-          "status": "in_stock",
-          "last_confirmed_status": "in_stock"
+          "status": "out_of_stock",
+          "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "JUKUPOP Sugar Filled Bundle – Includes NeeDoh & 4 More Sensory Toys",
@@ -5312,6 +5312,12 @@
           "url": "https://jukupop.com/products/needoh%C2%AE-squeeza-pepperoni-pizza-sensory-squishy-toy",
           "status": "unknown",
           "last_confirmed_status": "out_of_stock"
+        },
+        {
+          "name": "JUKUPOP Soft Squish Bundle – Includes NeeDoh Jack-Glow Lantern",
+          "url": "https://jukupop.com/products/jukupop-soft-squish-bundle-includes-needoh-jack-glow-lantern",
+          "status": "in_stock",
+          "last_confirmed_status": "in_stock"
         }
       ]
     },
@@ -8157,12 +8163,6 @@
           "last_confirmed_status": "in_stock"
         },
         {
-          "name": "Schylling Needoh - koule křupající jako pravý sníh",
-          "url": "https://www.mamiee.cz/p/schylling-snehova-krupava-koule",
-          "status": "in_stock",
-          "last_confirmed_status": "in_stock"
-        },
-        {
           "name": "Schylling NeeDoh Mačkací maxi míček Fuzz Ball",
           "url": "https://www.mamiee.cz/p/schylling-needoh-mackaci-maxi-micek-fuzz-ball",
           "status": "in_stock",
@@ -8238,6 +8238,12 @@
           "name": "ORIGINAL Schylling NeeDoh Mačkací kostka Nice Cube Candy Swirl, růžovo-bílé mramorování - střední",
           "url": "https://www.mamiee.cz/p/original-schylling-needoh-mackaci-kostka-nice-cube-candy-swirl-ruzovo-bile-mramorovani-stredni",
           "status": "in_stock",
+          "last_confirmed_status": "in_stock"
+        },
+        {
+          "name": "Schylling Needoh - koule křupající jako pravý sníh",
+          "url": "https://www.mamiee.cz/p/schylling-snehova-krupava-koule",
+          "status": "unknown",
           "last_confirmed_status": "in_stock"
         },
         {
