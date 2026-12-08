@@ -1,5 +1,5 @@
 {
-  "last_checked": "08 Dec 2026, 00:36",
+  "last_checked": "08 Dec 2026, 09:39",
   "shops": [
     {
       "name": "Cogs Toys & Games",
@@ -460,7 +460,7 @@
         {
           "name": "NeeDoh - Notificatie ontvangen",
           "url": "https://www.proshop.nl/Kleine-cadeautjes-voor-kinderen/NeeDoh-Nice-Icle-assorted/3452277",
-          "status": "in_stock",
+          "status": "unknown",
           "last_confirmed_status": "in_stock"
         },
         {
@@ -559,7 +559,7 @@
         {
           "name": "NeeDoh Nice Cream Cone 3 asst CDU",
           "url": "https://www.proshop.nl/Kleine-cadeautjes-voor-kinderen/NeeDoh-Nice-Cream-Cone-3-asst-CDU/3452278",
-          "status": "unknown",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -2930,7 +2930,7 @@
         {
           "name": "Needoh Nice Cube sortiert (Keine Auswahl möglich)",
           "url": "https://www.mueller.de/p/needoh-nice-cube-sortiert-keine-auswahl-moeglich-PPN3187268/",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -2960,7 +2960,7 @@
         {
           "name": "Needoh Cool Cats sortiert (Keine Auswahl möglich)",
           "url": "https://www.mueller.de/p/needoh-cool-cats-sortiert-keine-auswahl-moeglich-PPN3211313/",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -7294,8 +7294,8 @@
         {
           "name": "NeeDoh Schylling Nee Doh Ramen Noodle Squishy Fidget Toy",
           "url": "https://mthorshop.com/products/needoh-schylling-nee-doh-ramen-noodle-squishy-fidget-toy",
-          "status": "in_stock",
-          "last_confirmed_status": "in_stock"
+          "status": "out_of_stock",
+          "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "NeeDoh Glow in the Dark Squishy Fidget Toy Set of 5 Pink/ Green/ Orange/ Blue/ Purple",
@@ -8251,26 +8251,116 @@
       "country": "🇨🇿 Czech Republic",
       "products": [
         {
-          "name": "Schylling NeeDoh Mačkací neonový míček",
-          "url": "https://www.mamiee.cz/p/schylling-needoh-mackaci-neonovy-micek",
-          "status": "unknown",
-          "last_confirmed_status": "in_stock"
-        },
-        {
           "name": "Schylling NeeDoh Mačkací antistresová kapka",
           "url": "https://www.mamiee.cz/p/schylling-needoh-mackaci-antistresova-kapka",
-          "status": "unknown",
+          "status": "in_stock",
           "last_confirmed_status": "in_stock"
         },
         {
           "name": "Schylling NeeDoh Mačkací kaňka Sploot Splat",
           "url": "https://www.mamiee.cz/p/schylling-needoh-mackaci-kanka-sploot-splat",
-          "status": "unknown",
+          "status": "in_stock",
           "last_confirmed_status": "in_stock"
         },
         {
           "name": "Schylling NeeDoh Mačkací texturovaný - různé barvy",
           "url": "https://www.mamiee.cz/p/schylling-needoh-mackaci-texturovany",
+          "status": "in_stock",
+          "last_confirmed_status": "in_stock"
+        },
+        {
+          "name": "Schylling NeeDoh Mačkací antistresové kočičky 3 ks",
+          "url": "https://www.mamiee.cz/p/schylling-needoh-mackaci-antistresove-kocicky-3-ks",
+          "status": "in_stock",
+          "last_confirmed_status": "in_stock"
+        },
+        {
+          "name": "Schylling NeeDoh Mačkací maxi míček Fuzz Ball",
+          "url": "https://www.mamiee.cz/p/schylling-needoh-mackaci-maxi-micek-fuzz-ball",
+          "status": "in_stock",
+          "last_confirmed_status": "in_stock"
+        },
+        {
+          "name": "Schylling NeeDoh Mačkací kostka Nice Cube - střední",
+          "url": "https://www.mamiee.cz/p/schylling-needoh-mackaci-antistresova-kostka-nice-cube-stredni",
+          "status": "in_stock",
+          "last_confirmed_status": "in_stock"
+        },
+        {
+          "name": "Schylling NeeDoh Mačkací kostka Teenie Nice Ice Baby",
+          "url": "https://www.mamiee.cz/p/schylling-needoh-mackaci-kostka-teenie-nice-ice-baby",
+          "status": "in_stock",
+          "last_confirmed_status": "in_stock"
+        },
+        {
+          "name": "NeeDoh mačkací heboučká kočička - Schylling Knittens, antistresová pomůcka",
+          "url": "https://www.mamiee.cz/p/schylling-needoh-knittens-mackaci-hebka-antistresova-kocka",
+          "status": "in_stock",
+          "last_confirmed_status": "in_stock"
+        },
+        {
+          "name": "Schylling NeeDoh Barevné mačkací mini míčky Swirl 4 ks",
+          "url": "https://www.mamiee.cz/p/schylling-needoh-barevne-mackaci-mini-micky-swirl-4-ks",
+          "status": "in_stock",
+          "last_confirmed_status": "in_stock"
+        },
+        {
+          "name": "Schylling NeeDoh Barevné mačkací míčky Fuzz Ball 4 ks",
+          "url": "https://www.mamiee.cz/p/schylling-needoh-barevne-mackaci-micky-fuzz-ball-4-ks",
+          "status": "in_stock",
+          "last_confirmed_status": "in_stock"
+        },
+        {
+          "name": "Schylling NeeDoh Glowy Ghost Mačkací antistresový duch svítící ve tmě",
+          "url": "https://www.mamiee.cz/p/schylling-needoh-glowy-ghost-mackaci-antistresovy-duch-svitici-ve-tme",
+          "status": "in_stock",
+          "last_confirmed_status": "in_stock"
+        },
+        {
+          "name": "Schylling NeeDoh Squisher Reindoh Mačkací vánoční sob - limitovaná vánoční edice",
+          "url": "https://www.mamiee.cz/p/schylling-needoh-squisher-reindoh-mackaci-vanocni-sob",
+          "status": "in_stock",
+          "last_confirmed_status": "in_stock"
+        },
+        {
+          "name": "Needoh Schylling Baby Boos \"Teenie\" - SVÍTÍCÍ ve tmě, 3 ks v balení",
+          "url": "https://www.mamiee.cz/p/schylling-needoh-baby-boos-mackaci-duch",
+          "status": "in_stock",
+          "last_confirmed_status": "in_stock"
+        },
+        {
+          "name": "ORIGINAL Schylling NeeDoh Adventní kalendář 2026 - limitovaná edice téměř v každém okénku",
+          "url": "https://www.mamiee.cz/p/schylling-needoh-adventni-kalendar-2026",
+          "status": "in_stock",
+          "last_confirmed_status": "in_stock"
+        },
+        {
+          "name": "Schylling NeeDoh Mačkací kostky Mini Nice Ice Baby Teenie 4 ks",
+          "url": "https://www.mamiee.cz/p/schylling-needoh-mackaci-kostky-mini-nice-ice-baby-teenie-4-ks",
+          "status": "in_stock",
+          "last_confirmed_status": "in_stock"
+        },
+        {
+          "name": "Schylling NeeDoh Mačkací mini míčky Fuzz Ball, 3 kusy - různé barevné kombinace",
+          "url": "https://www.mamiee.cz/p/schylling-needoh-mackaci-mini-micky-fuzz-ball-strapate-trojbaleni",
+          "status": "in_stock",
+          "last_confirmed_status": "in_stock"
+        },
+        {
+          "name": "Schylling NeeDoh Mačkací dýně svítící ve tmě - různé druhy, Jack-Glow Lantern antistres",
+          "url": "https://www.mamiee.cz/p/schylling-needoh-jack-glow-lantern-mackaci-antistresova-dyne-svitici-ve-tme",
+          "status": "in_stock",
+          "last_confirmed_status": "in_stock"
+        },
+        {
+          "name": "ORIGINAL Schylling NeeDoh Mačkací kostka Nice Cube Candy Swirl, růžovo-bílé mramorování - střední",
+          "url": "https://www.mamiee.cz/p/original-schylling-needoh-mackaci-kostka-nice-cube-candy-swirl-ruzovo-bile-mramorovani-stredni",
+          "status": "in_stock",
+          "last_confirmed_status": "in_stock"
+        },
+        {
+          "name": "Schylling NeeDoh Mačkací neonový míček",
+          "url": "https://www.mamiee.cz/p/schylling-needoh-mackaci-neonovy-micek",
           "status": "unknown",
           "last_confirmed_status": "in_stock"
         },
@@ -8281,98 +8371,8 @@
           "last_confirmed_status": "in_stock"
         },
         {
-          "name": "Schylling NeeDoh Mačkací antistresové kočičky 3 ks",
-          "url": "https://www.mamiee.cz/p/schylling-needoh-mackaci-antistresove-kocicky-3-ks",
-          "status": "unknown",
-          "last_confirmed_status": "in_stock"
-        },
-        {
-          "name": "Schylling NeeDoh Mačkací maxi míček Fuzz Ball",
-          "url": "https://www.mamiee.cz/p/schylling-needoh-mackaci-maxi-micek-fuzz-ball",
-          "status": "unknown",
-          "last_confirmed_status": "in_stock"
-        },
-        {
-          "name": "Schylling NeeDoh Mačkací kostka Nice Cube - střední",
-          "url": "https://www.mamiee.cz/p/schylling-needoh-mackaci-antistresova-kostka-nice-cube-stredni",
-          "status": "unknown",
-          "last_confirmed_status": "in_stock"
-        },
-        {
           "name": "Schylling NeeDoh Mini koblížky (posypané míčky), 6 ks",
           "url": "https://www.mamiee.cz/p/schylling-needoh-mini-koblihy-6-ks-posypane-micky",
-          "status": "unknown",
-          "last_confirmed_status": "in_stock"
-        },
-        {
-          "name": "Schylling NeeDoh Mačkací kostka Teenie Nice Ice Baby",
-          "url": "https://www.mamiee.cz/p/schylling-needoh-mackaci-kostka-teenie-nice-ice-baby",
-          "status": "unknown",
-          "last_confirmed_status": "in_stock"
-        },
-        {
-          "name": "NeeDoh mačkací heboučká kočička - Schylling Knittens, antistresová pomůcka",
-          "url": "https://www.mamiee.cz/p/schylling-needoh-knittens-mackaci-hebka-antistresova-kocka",
-          "status": "unknown",
-          "last_confirmed_status": "in_stock"
-        },
-        {
-          "name": "Schylling NeeDoh Barevné mačkací míčky Fuzz Ball 4 ks",
-          "url": "https://www.mamiee.cz/p/schylling-needoh-barevne-mackaci-micky-fuzz-ball-4-ks",
-          "status": "unknown",
-          "last_confirmed_status": "in_stock"
-        },
-        {
-          "name": "Schylling NeeDoh Glowy Ghost Mačkací antistresový duch svítící ve tmě",
-          "url": "https://www.mamiee.cz/p/schylling-needoh-glowy-ghost-mackaci-antistresovy-duch-svitici-ve-tme",
-          "status": "unknown",
-          "last_confirmed_status": "in_stock"
-        },
-        {
-          "name": "Schylling NeeDoh Squisher Reindoh Mačkací vánoční sob - limitovaná vánoční edice",
-          "url": "https://www.mamiee.cz/p/schylling-needoh-squisher-reindoh-mackaci-vanocni-sob",
-          "status": "unknown",
-          "last_confirmed_status": "in_stock"
-        },
-        {
-          "name": "Needoh Schylling Baby Boos \"Teenie\" - SVÍTÍCÍ ve tmě, 3 ks v balení",
-          "url": "https://www.mamiee.cz/p/schylling-needoh-baby-boos-mackaci-duch",
-          "status": "unknown",
-          "last_confirmed_status": "in_stock"
-        },
-        {
-          "name": "ORIGINAL Schylling NeeDoh Adventní kalendář 2026 - limitovaná edice téměř v každém okénku",
-          "url": "https://www.mamiee.cz/p/schylling-needoh-adventni-kalendar-2026",
-          "status": "unknown",
-          "last_confirmed_status": "in_stock"
-        },
-        {
-          "name": "Schylling NeeDoh Mačkací kostky Mini Nice Ice Baby Teenie 4 ks",
-          "url": "https://www.mamiee.cz/p/schylling-needoh-mackaci-kostky-mini-nice-ice-baby-teenie-4-ks",
-          "status": "unknown",
-          "last_confirmed_status": "in_stock"
-        },
-        {
-          "name": "Schylling NeeDoh Mačkací mini míčky Fuzz Ball, 3 kusy - různé barevné kombinace",
-          "url": "https://www.mamiee.cz/p/schylling-needoh-mackaci-mini-micky-fuzz-ball-strapate-trojbaleni",
-          "status": "unknown",
-          "last_confirmed_status": "in_stock"
-        },
-        {
-          "name": "Schylling NeeDoh Mačkací dýně svítící ve tmě - různé druhy, Jack-Glow Lantern antistres",
-          "url": "https://www.mamiee.cz/p/schylling-needoh-jack-glow-lantern-mackaci-antistresova-dyne-svitici-ve-tme",
-          "status": "unknown",
-          "last_confirmed_status": "in_stock"
-        },
-        {
-          "name": "ORIGINAL Schylling NeeDoh Mačkací kostka Nice Cube Candy Swirl, růžovo-bílé mramorování - střední",
-          "url": "https://www.mamiee.cz/p/original-schylling-needoh-mackaci-kostka-nice-cube-candy-swirl-ruzovo-bile-mramorovani-stredni",
-          "status": "unknown",
-          "last_confirmed_status": "in_stock"
-        },
-        {
-          "name": "Schylling NeeDoh Barevné mačkací mini míčky Swirl 4 ks",
-          "url": "https://www.mamiee.cz/p/schylling-needoh-barevne-mackaci-mini-micky-swirl-4-ks",
           "status": "unknown",
           "last_confirmed_status": "in_stock"
         },
