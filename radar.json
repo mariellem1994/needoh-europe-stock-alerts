@@ -1,5 +1,5 @@
 {
-  "last_checked": "08 Dec 2026, 09:39",
+  "last_checked": "08 Dec 2026, 21:56",
   "shops": [
     {
       "name": "Cogs Toys & Games",
@@ -144,12 +144,6 @@
           "last_confirmed_status": "out_of_stock"
         },
         {
-          "name": "NeeDoh Mello Mallo",
-          "url": "https://www.cogstoysandgames.ie/products/needoh-mello-mallo",
-          "status": "out_of_stock",
-          "last_confirmed_status": "out_of_stock"
-        },
-        {
           "name": "NeeDoh Sploot Splat",
           "url": "https://www.cogstoysandgames.ie/products/needoh-sploot-splat",
           "status": "out_of_stock",
@@ -189,6 +183,12 @@
           "name": "Colour Changing Nee Doh",
           "url": "https://www.cogstoysandgames.ie/products/colour-changing-nee-doh",
           "status": "out_of_stock",
+          "last_confirmed_status": "out_of_stock"
+        },
+        {
+          "name": "NeeDoh Mello Mallo",
+          "url": "https://www.cogstoysandgames.ie/products/needoh-mello-mallo",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -559,7 +559,7 @@
         {
           "name": "NeeDoh Nice Cream Cone 3 asst CDU",
           "url": "https://www.proshop.nl/Kleine-cadeautjes-voor-kinderen/NeeDoh-Nice-Cream-Cone-3-asst-CDU/3452278",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -2940,9 +2940,21 @@
           "last_confirmed_status": "out_of_stock"
         },
         {
+          "name": "Needoh - 4 Pack",
+          "url": "https://www.mueller.de/p/needoh-4-pack-PPN3187270/",
+          "status": "unknown",
+          "last_confirmed_status": "out_of_stock"
+        },
+        {
           "name": "Needoh Wildcatfuzz Ball sortiert (Keine Auswahl möglich)",
           "url": "https://www.mueller.de/p/needoh-wildcatfuzz-ball-sortiert-keine-auswahl-moeglich-PPN3211370/",
           "status": "out_of_stock",
+          "last_confirmed_status": "out_of_stock"
+        },
+        {
+          "name": "NEEDOH - GUMDROP (Keine Auswahl möglich)",
+          "url": "https://www.mueller.de/p/needoh-gumdrop-keine-auswahl-moeglich-PPN3178000/",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -2952,20 +2964,8 @@
           "last_confirmed_status": "out_of_stock"
         },
         {
-          "name": "Needoh - 4 Pack",
-          "url": "https://www.mueller.de/p/needoh-4-pack-PPN3187270/",
-          "status": "unknown",
-          "last_confirmed_status": "out_of_stock"
-        },
-        {
           "name": "Needoh Cool Cats sortiert (Keine Auswahl möglich)",
           "url": "https://www.mueller.de/p/needoh-cool-cats-sortiert-keine-auswahl-moeglich-PPN3211313/",
-          "status": "unknown",
-          "last_confirmed_status": "out_of_stock"
-        },
-        {
-          "name": "NEEDOH - GUMDROP (Keine Auswahl möglich)",
-          "url": "https://www.mueller.de/p/needoh-gumdrop-keine-auswahl-moeglich-PPN3178000/",
           "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         }
@@ -3683,20 +3683,20 @@
       "country": "🇷🇴 Romania",
       "products": [
         {
-          "name": "Set 3 jucarii anti-stres - Needoh - Cool Cats",
+          "name": "NeeDoh Polar Glow Penguin (EAN 0019649508433)",
+          "url": "https://carturesti.ro/jucarii/jucarie-antistres-reflectorizanta-pinguin-3-culori-pret-pe-bucata-4900197246",
+          "status": "out_of_stock",
+          "last_confirmed_status": "out_of_stock"
+        },
+        {
+          "name": "set 3 jucarii anti stres needoh cool cats 4737410669",
           "url": "https://carturesti.ro/jucarii/set-3-jucarii-anti-stres-needoh-cool-cats-4737410669",
           "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
-          "name": "Jucarie antistres - NeeDoh - Nice Cube (mai multe culori - pret pe bucata)",
+          "name": "jucarie antistres needoh nice cube mai multe culori pret pe bucata 3968616035",
           "url": "https://carturesti.ro/jucarii/jucarie-antistres-needoh-nice-cube-mai-multe-culori-pret-pe-bucata-3968616035",
-          "status": "out_of_stock",
-          "last_confirmed_status": "out_of_stock"
-        },
-        {
-          "name": "NeeDoh Polar Glow Penguin (EAN 0019649508433)",
-          "url": "https://carturesti.ro/jucarii/jucarie-antistres-reflectorizanta-pinguin-3-culori-pret-pe-bucata-4900197246",
           "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
@@ -3709,7 +3709,7 @@
         {
           "name": "jucarie antistres nee doh dohjees monsters 2073208220",
           "url": "https://carturesti.ro/jucarii/jucarie-antistres-nee-doh-dohjees-monsters-2073208220",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -3721,7 +3721,7 @@
         {
           "name": "jucarie antistres nee doh atomic 3 culori pret pe bucata 2073208229",
           "url": "https://carturesti.ro/jucarii/jucarie-antistres-nee-doh-atomic-3-culori-pret-pe-bucata-2073208229",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         }
       ]
@@ -5069,7 +5069,7 @@
         {
           "name": "Happy Cherry Squishy Toy by Haribo - Drop 1 PREORDER Regular price £10.00",
           "url": "https://www.junioredition.com/products/happy-cherry-squishy-toy-by-haribo",
-          "status": "unknown"
+          "status": "error"
         },
         {
           "name": "Fried Egg Squishy Toy by Haribo - Drop 1 PREORDER Regular price £10.00",
@@ -5096,7 +5096,7 @@
         {
           "name": "Nice Cube Candy Swirl Needoh Squishy Toy by Schylling",
           "url": "https://www.junioredition.com/products/nice-cube-candy-swirl-needoh-squishy-toy-by-schylling",
-          "status": "out_of_stock",
+          "status": "error",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -5112,19 +5112,19 @@
         {
           "name": "Fuzz Ball Wonder Waves Needoh Squishy Toy by Schylling",
           "url": "https://www.junioredition.com/products/fuzz-ball-wonder-waves-needoh-squishy-toy-by-schylling",
-          "status": "out_of_stock",
+          "status": "error",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "Dream Drop Needoh Squishy Toy by Schylling",
           "url": "https://www.junioredition.com/products/dream-drop-needoh-squishy-toy-by-schylling",
-          "status": "out_of_stock",
+          "status": "error",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "Gumdrop Needoh Squishy Toy by Schylling",
           "url": "https://www.junioredition.com/products/gumdrop-needoh-squishy-toy-by-schylling",
-          "status": "out_of_stock",
+          "status": "error",
           "last_confirmed_status": "out_of_stock"
         }
       ]
@@ -6730,7 +6730,7 @@
         {
           "name": "NeeDoh Fuzz Ball Wonder Waves Squishy Fidget Toy Orange",
           "url": "https://mthorshop.com/products/needoh-fuzz-ball-wonder-waves-squishy-fidget-toy-orange",
-          "status": "in_stock",
+          "status": "error",
           "last_confirmed_status": "in_stock"
         },
         {
@@ -8212,15 +8212,15 @@
       "country": "🇵🇱 Poland",
       "products": [
         {
-          "name": "Gniotek sensoryczny Schylling kostka lodu Nice Cube NeeDoh Niebieski",
+          "name": "NeeDoh gniotek sensoryczny schylling kostka lodu nice cube needoh niebieski",
           "url": "https://zabawkaiwyprawka.pl/produkt/gniotek-sensoryczny-schylling-kostka-lodu-nice-cube-needoh-niebieski",
-          "status": "out_of_stock",
+          "status": "error",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "Gniotek sensoryczny Schylling kostka lodu Nice Cube NeeDoh Różowy",
           "url": "https://zabawkaiwyprawka.pl/produkt/gniotek-sensoryczny-schylling-kostka-lodu-nice-cube-needoh-rozowy",
-          "status": "out_of_stock",
+          "status": "error",
           "last_confirmed_status": "out_of_stock"
         }
       ]
@@ -8317,12 +8317,6 @@
           "last_confirmed_status": "in_stock"
         },
         {
-          "name": "Schylling NeeDoh Squisher Reindoh Mačkací vánoční sob - limitovaná vánoční edice",
-          "url": "https://www.mamiee.cz/p/schylling-needoh-squisher-reindoh-mackaci-vanocni-sob",
-          "status": "in_stock",
-          "last_confirmed_status": "in_stock"
-        },
-        {
           "name": "Needoh Schylling Baby Boos \"Teenie\" - SVÍTÍCÍ ve tmě, 3 ks v balení",
           "url": "https://www.mamiee.cz/p/schylling-needoh-baby-boos-mackaci-duch",
           "status": "in_stock",
@@ -8341,14 +8335,14 @@
           "last_confirmed_status": "in_stock"
         },
         {
-          "name": "Schylling NeeDoh Mačkací mini míčky Fuzz Ball, 3 kusy - různé barevné kombinace",
-          "url": "https://www.mamiee.cz/p/schylling-needoh-mackaci-mini-micky-fuzz-ball-strapate-trojbaleni",
+          "name": "Schylling NeeDoh Mačkací dýně svítící ve tmě - různé druhy, Jack-Glow Lantern antistres",
+          "url": "https://www.mamiee.cz/p/schylling-needoh-jack-glow-lantern-mackaci-antistresova-dyne-svitici-ve-tme",
           "status": "in_stock",
           "last_confirmed_status": "in_stock"
         },
         {
-          "name": "Schylling NeeDoh Mačkací dýně svítící ve tmě - různé druhy, Jack-Glow Lantern antistres",
-          "url": "https://www.mamiee.cz/p/schylling-needoh-jack-glow-lantern-mackaci-antistresova-dyne-svitici-ve-tme",
+          "name": "Schylling NeeDoh Mačkací mini míčky Fuzz Ball, 3 kusy - různé barevné kombinace",
+          "url": "https://www.mamiee.cz/p/schylling-needoh-mackaci-mini-micky-fuzz-ball-strapate-trojbaleni",
           "status": "in_stock",
           "last_confirmed_status": "in_stock"
         },
@@ -8356,6 +8350,12 @@
           "name": "ORIGINAL Schylling NeeDoh Mačkací kostka Nice Cube Candy Swirl, růžovo-bílé mramorování - střední",
           "url": "https://www.mamiee.cz/p/original-schylling-needoh-mackaci-kostka-nice-cube-candy-swirl-ruzovo-bile-mramorovani-stredni",
           "status": "in_stock",
+          "last_confirmed_status": "in_stock"
+        },
+        {
+          "name": "Schylling NeeDoh Squisher Reindoh Mačkací vánoční sob - limitovaná vánoční edice",
+          "url": "https://www.mamiee.cz/p/schylling-needoh-squisher-reindoh-mackaci-vanocni-sob",
+          "status": "unknown",
           "last_confirmed_status": "in_stock"
         },
         {
@@ -8413,12 +8413,6 @@
           "last_confirmed_status": "in_stock"
         },
         {
-          "name": "schylling needoh mackaci antistresova kapka 1 ks",
-          "url": "https://www.dracek.cz/schylling-needoh-mackaci-antistresova-kapka-1-ks",
-          "status": "in_stock",
-          "last_confirmed_status": "in_stock"
-        },
-        {
           "name": "schylling needoh mackaci kanka sploot splat",
           "url": "https://www.dracek.cz/schylling-needoh-mackaci-kanka-sploot-splat",
           "status": "in_stock",
@@ -8431,8 +8425,8 @@
           "last_confirmed_status": "in_stock"
         },
         {
-          "name": "schylling needoh mackaci kostka nice cube candy swirl",
-          "url": "https://www.dracek.cz/schylling-needoh-mackaci-kostka-nice-cube-candy-swirl",
+          "name": "schylling needoh mackaci antistresova kapka 1 ks",
+          "url": "https://www.dracek.cz/schylling-needoh-mackaci-antistresova-kapka-1-ks",
           "status": "in_stock",
           "last_confirmed_status": "in_stock"
         },
@@ -8452,6 +8446,12 @@
           "name": "schylling mackaci texturovany needoh gumdrop",
           "url": "https://www.dracek.cz/schylling-mackaci-texturovany-needoh-gumdrop",
           "status": "in_stock",
+          "last_confirmed_status": "in_stock"
+        },
+        {
+          "name": "schylling needoh mackaci kostka nice cube candy swirl",
+          "url": "https://www.dracek.cz/schylling-needoh-mackaci-kostka-nice-cube-candy-swirl",
+          "status": "unknown",
           "last_confirmed_status": "in_stock"
         },
         {
@@ -8955,12 +8955,6 @@
       "country": "🇳🇱 Netherlands",
       "products": [
         {
-          "name": "Nice Cube",
-          "url": "https://www.lobbes.nl/speelgoed/uitdeelcadeautjes/fidget-toys/detail/4650669-needoh-nice-cube-sensorisch-stressspeeltje-met-goo-vulling",
-          "status": "out_of_stock",
-          "last_confirmed_status": "out_of_stock"
-        },
-        {
           "name": "Teenie Glob",
           "url": "https://www.lobbes.nl/speelgoed/uitdeelcadeautjes/fidget-toys/detail/4650674-needoh-teenie-glob-kleur-3-pack",
           "status": "out_of_stock",
@@ -9008,6 +9002,12 @@
           "name": "Nice Cube Glow",
           "url": "https://www.lobbes.nl/speelgoed/uitdeelcadeautjes/fidget-toys/detail/4650686-needoh-nice-cube-glow-needoh",
           "status": "error"
+        },
+        {
+          "name": "Nice Cube",
+          "url": "https://www.lobbes.nl/speelgoed/uitdeelcadeautjes/fidget-toys/detail/4650669-needoh-nice-cube-sensorisch-stressspeeltje-met-goo-vulling",
+          "status": "error",
+          "last_confirmed_status": "out_of_stock"
         }
       ]
     }
