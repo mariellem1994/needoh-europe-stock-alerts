@@ -1,5 +1,5 @@
 {
-  "last_checked": "17 Dec 2026, 14:22",
+  "last_checked": "17 Dec 2026, 19:41",
   "shops": [
     {
       "name": "Cogs Toys & Games",
@@ -321,19 +321,19 @@
         {
           "name": "needoh classic needoh balls 1 stuk roze.html",
           "url": "https://www.spellenrijk.nl/artikel/50871/needoh-classic-needoh-balls-1-stuk-roze.html",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "needoh classic needoh balls 1 stuk oranje.html",
           "url": "https://www.spellenrijk.nl/artikel/50652/needoh-classic-needoh-balls-1-stuk-oranje.html",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "needoh classic needoh balls 1 stuk groen.html",
           "url": "https://www.spellenrijk.nl/artikel/50650/needoh-classic-needoh-balls-1-stuk-groen.html",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -424,6 +424,12 @@
           "last_confirmed_status": "in_stock"
         },
         {
+          "name": "NeeDoh Teenie Swirl Multi-Pack",
+          "url": "https://www.internet-speelgoedwinkel.nl/teenie-swirl.html",
+          "status": "in_stock",
+          "last_confirmed_status": "in_stock"
+        },
+        {
           "name": "NeeDoh Swirl Nice Cube",
           "url": "https://www.internet-speelgoedwinkel.nl/nd-swirlnicecube.html",
           "status": "unknown",
@@ -453,6 +459,29 @@
       "country": "🇳🇱 Netherlands",
       "products": [
         {
+          "name": "NeeDoh - Notificatie ontvangen",
+          "url": "https://www.proshop.nl/Kleine-cadeautjes-voor-kinderen/NeeDoh-Nice-Icle-assorted/3452277",
+          "status": "unknown",
+          "last_confirmed_status": "in_stock"
+        },
+        {
+          "name": "NeeDoh - Notificatie ontvangen",
+          "url": "https://www.proshop.nl/Kleine-cadeautjes-voor-kinderen/NeeDoh-Peace-O-Cake-assorted/3452275",
+          "status": "unknown",
+          "last_confirmed_status": "in_stock"
+        },
+        {
+          "name": "NeeDoh - Notificatie ontvangen",
+          "url": "https://www.proshop.nl/Kleine-cadeautjes-voor-kinderen/NeeDoh-Jelly-Squish-assorted/3411627",
+          "status": "unknown"
+        },
+        {
+          "name": "NeeDoh - Notificatie ontvangen",
+          "url": "https://www.proshop.nl/Kleine-cadeautjes-voor-kinderen/NeeDoh-Fuzz-Ball-Flower-Power-1pk-assorted/3414039",
+          "status": "unknown",
+          "last_confirmed_status": "out_of_stock"
+        },
+        {
           "name": "NeeDoh Jelly Hops",
           "url": "https://www.proshop.nl/Kleine-cadeautjes-voor-kinderen/NeeDoh-Jelly-Hops-assorted/3411633",
           "status": "unknown"
@@ -460,7 +489,7 @@
         {
           "name": "NeeDoh Puff Puff",
           "url": "https://www.proshop.nl/Kleine-cadeautjes-voor-kinderen/NeeDoh-Puff-Puff/3452465",
-          "status": "unknown",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -498,32 +527,9 @@
           "last_confirmed_status": "out_of_stock"
         },
         {
-          "name": "NeeDoh - Notificatie ontvangen",
-          "url": "https://www.proshop.nl/Kleine-cadeautjes-voor-kinderen/NeeDoh-Nice-Icle-assorted/3452277",
-          "status": "unknown",
-          "last_confirmed_status": "in_stock"
-        },
-        {
-          "name": "NeeDoh - Notificatie ontvangen",
-          "url": "https://www.proshop.nl/Kleine-cadeautjes-voor-kinderen/NeeDoh-Peace-O-Cake-assorted/3452275",
-          "status": "unknown",
-          "last_confirmed_status": "in_stock"
-        },
-        {
-          "name": "NeeDoh - Notificatie ontvangen",
-          "url": "https://www.proshop.nl/Kleine-cadeautjes-voor-kinderen/NeeDoh-Jelly-Squish-assorted/3411627",
-          "status": "unknown"
-        },
-        {
-          "name": "NeeDoh - Notificatie ontvangen",
-          "url": "https://www.proshop.nl/Kleine-cadeautjes-voor-kinderen/NeeDoh-Fuzz-Ball-Flower-Power-1pk-assorted/3414039",
-          "status": "unknown",
-          "last_confirmed_status": "out_of_stock"
-        },
-        {
           "name": "NeeDoh Candy Swirl Nice Cube CDU",
           "url": "https://www.proshop.nl/Kleine-cadeautjes-voor-kinderen/NeeDoh-Candy-Swirl-Nice-Cube-CDU/3452272",
-          "status": "unknown",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -559,7 +565,7 @@
         {
           "name": "NeeDoh Nice Cube Swirl assorted",
           "url": "https://www.proshop.nl/Kleine-cadeautjes-voor-kinderen/NeeDoh-Nice-Cube-Swirl-assorted/3407588",
-          "status": "unknown",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -738,7 +744,7 @@
         {
           "name": "NeeDoh - Modtag notifikation",
           "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Color-Change-Cube-assorted/3411629",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -773,7 +779,7 @@
         {
           "name": "NeeDoh Fuzz Ball Wild Cats 4 asst. Fuzz Ball Wild Cats NEEDOH® er tekstureret og giver en pels-blød squishy oplevelse. Den kombinerer den velkendte squishy med ultra-bløde overflad",
           "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Fuzz-Ball-Wild-Cats-4-asst/3452468",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -1510,20 +1516,8 @@
           "status": "unknown"
         },
         {
-          "name": "NeeDoh needoh by schylling needoh color change fidget cube syccbnd",
-          "url": "https://misslemonade.pl/en/toys-and-hobbies/toys-for-kids/sensory-toys/needoh-by-schylling-needoh-color-change-fidget-cube-syccbnd.html",
-          "status": "in_stock",
-          "last_confirmed_status": "in_stock"
-        },
-        {
           "name": "NeeDoh needoh by schylling needoh gumdrop squishy fidget toy sygdnd",
           "url": "https://misslemonade.pl/en/toys-and-hobbies/toys-for-kids/sensory-toys/needoh-by-schylling-needoh-gumdrop-squishy-fidget-toy-sygdnd.html",
-          "status": "in_stock",
-          "last_confirmed_status": "in_stock"
-        },
-        {
-          "name": "NeeDoh needoh by schylling needoh teenie fuzz ball multipack 3 pcs syfzbtnd",
-          "url": "https://misslemonade.pl/en/toys-and-hobbies/toys-for-kids/sensory-toys/needoh-by-schylling-needoh-teenie-fuzz-ball-multipack-3-pcs-syfzbtnd.html",
           "status": "in_stock",
           "last_confirmed_status": "in_stock"
         },
@@ -1544,6 +1538,12 @@
           "url": "https://misslemonade.pl/en/toys-and-hobbies/toys-for-kids/sensory-toys/needoh-by-schylling-needoh-sploot-splat-stress-ball-sysplnd.html",
           "status": "in_stock",
           "last_confirmed_status": "in_stock"
+        },
+        {
+          "name": "NeeDoh needoh by schylling needoh color change fidget cube syccbnd",
+          "url": "https://misslemonade.pl/en/toys-and-hobbies/toys-for-kids/sensory-toys/needoh-by-schylling-needoh-color-change-fidget-cube-syccbnd.html",
+          "status": "out_of_stock",
+          "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "NeeDoh needoh by schylling needoh color changing stress ball syccsq",
@@ -1614,6 +1614,12 @@
         {
           "name": "NeeDoh needoh by schylling needoh snow ball crunch stress ball sysnbc",
           "url": "https://misslemonade.pl/en/toys-and-hobbies/toys-for-kids/sensory-toys/needoh-by-schylling-needoh-snow-ball-crunch-stress-ball-sysnbc.html",
+          "status": "out_of_stock",
+          "last_confirmed_status": "out_of_stock"
+        },
+        {
+          "name": "NeeDoh needoh by schylling needoh teenie fuzz ball multipack 3 pcs syfzbtnd",
+          "url": "https://misslemonade.pl/en/toys-and-hobbies/toys-for-kids/sensory-toys/needoh-by-schylling-needoh-teenie-fuzz-ball-multipack-3-pcs-syfzbtnd.html",
           "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
@@ -3058,6 +3064,11 @@
           "status": "unknown"
         },
         {
+          "name": "schylling needoh mackaci anti stress cap 1 piece",
+          "url": "https://www.bavixo.cz/p/schylling-needoh-mackaci-anti-stress-cap-1-piece",
+          "status": "unknown"
+        },
+        {
           "name": "schylling needoh mackaci antistresove kocicky 3 ks",
           "url": "https://www.bavixo.cz/p/schylling-needoh-mackaci-antistresove-kocicky-3-ks",
           "status": "unknown"
@@ -3068,6 +3079,11 @@
           "status": "unknown"
         },
         {
+          "name": "schylling mackaci kostka needoh ruzova 1 ks",
+          "url": "https://www.bavixo.cz/p/schylling-mackaci-kostka-needoh-ruzova-1-ks",
+          "status": "unknown"
+        },
+        {
           "name": "schylling needoh barevne mackaci mini micky swirl 4 ks",
           "url": "https://www.bavixo.cz/p/schylling-needoh-barevne-mackaci-mini-micky-swirl-4-ks",
           "status": "unknown"
@@ -3075,16 +3091,6 @@
         {
           "name": "schylling needoh mackaci maxi micek fuzz ball",
           "url": "https://www.bavixo.cz/p/schylling-needoh-mackaci-maxi-micek-fuzz-ball",
-          "status": "unknown"
-        },
-        {
-          "name": "schylling needoh mackaci anti stress cap 1 piece",
-          "url": "https://www.bavixo.cz/p/schylling-needoh-mackaci-anti-stress-cap-1-piece",
-          "status": "unknown"
-        },
-        {
-          "name": "schylling mackaci kostka needoh ruzova 1 ks",
-          "url": "https://www.bavixo.cz/p/schylling-mackaci-kostka-needoh-ruzova-1-ks",
           "status": "unknown"
         },
         {
@@ -3566,6 +3572,12 @@
           "status": "unknown"
         },
         {
+          "name": "Needoh Nice Cream Cone",
+          "url": "https://www.prisma.fi/tuotteet/111420401/needoh-nice-cream-cone-111420401",
+          "status": "in_stock",
+          "last_confirmed_status": "in_stock"
+        },
+        {
           "name": "NEEDOH Nice Cube puristeltava lelu, erilaisia",
           "url": "https://www.prisma.fi/tuotteet/110701502/needoh-nice-cube-puristeltava-lelu-erilaisia-110701502",
           "status": "out_of_stock",
@@ -3611,12 +3623,6 @@
           "name": "Needoh Gumdrop",
           "url": "https://www.prisma.fi/tuotteet/111202705/needoh-gumdrop-111202705",
           "status": "out_of_stock",
-          "last_confirmed_status": "out_of_stock"
-        },
-        {
-          "name": "Needoh Nice Cream Cone",
-          "url": "https://www.prisma.fi/tuotteet/111420401/needoh-nice-cream-cone-111420401",
-          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -3925,7 +3931,7 @@
         {
           "name": "jucarie antistres nee doh dohjees monsters 2073208220",
           "url": "https://carturesti.ro/jucarii/jucarie-antistres-nee-doh-dohjees-monsters-2073208220",
-          "status": "unknown",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -4541,6 +4547,12 @@
         {
           "name": "Teenie Nice Ice Baby Needoh - 4 Pack",
           "url": "https://www.thedyslexiashop.co.uk/products/teenie-nice-ice-baby-needoh-4-pack",
+          "status": "out_of_stock",
+          "last_confirmed_status": "out_of_stock"
+        },
+        {
+          "name": "NeeDoh Nice Cream Cone",
+          "url": "https://www.thedyslexiashop.co.uk/products/needoh-nice-cream-cone",
           "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         }
@@ -5183,7 +5195,7 @@
         {
           "name": "Needoh 2026 Christmas Advent Calendar Stress Ball Set",
           "url": "https://www.toys4you.co.uk/products/needoh-2026-christmas-advent-calendar-stress-ball-set",
-          "status": "out_of_stock",
+          "status": "error",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -5195,13 +5207,13 @@
         {
           "name": "Needoh Nice Ice Baby Fidget Cube",
           "url": "https://www.toys4you.co.uk/products/schylling-needoh-nice-ice-baby-sensory-squeeze-toy",
-          "status": "out_of_stock",
+          "status": "error",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "Schylling NeeDoh Gumdrop Squishy Fidget Toy",
           "url": "https://www.toys4you.co.uk/products/schylling-needoh-gumdrop-squishy-fidget-toy",
-          "status": "out_of_stock",
+          "status": "error",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -5212,19 +5224,31 @@
         {
           "name": "Schylling Needoh Polar Glow Penguin Christmas Fidget Toy",
           "url": "https://www.toys4you.co.uk/products/schylling-needoh-polar-glow-penguin-christmas-fidget-toy",
-          "status": "out_of_stock",
+          "status": "error",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "NeeDoh Mello Mallo Stress Ball",
           "url": "https://www.toys4you.co.uk/products/needoh-mello-mallo-stress-ball",
-          "status": "out_of_stock",
+          "status": "error",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "NeeDoh product",
           "url": "https://www.toys4you.co.uk/products/ktl-nice-ice-cube-squishy-sensory-toy",
           "status": "unknown"
+        },
+        {
+          "name": "NeeDoh Nice Berg Swirl Giant Marbled Fidget Cube (Random Colour Supplied)",
+          "url": "https://www.toys4you.co.uk/products/needoh-nice-berg-swirl-giant-marbled-fidget-cube",
+          "status": "in_stock",
+          "last_confirmed_status": "in_stock"
+        },
+        {
+          "name": "NeeDoh Nice Cube Swirl Super Solid Squish Stress Relieving Fidget Toy",
+          "url": "https://www.toys4you.co.uk/products/needoh-nice-cube-swirl-super-solid-squish-stress-relieving-fidget-toy",
+          "status": "in_stock",
+          "last_confirmed_status": "in_stock"
         }
       ]
     },
@@ -6609,7 +6633,7 @@
         {
           "name": "NeeDoh dohjees needoh",
           "url": "https://brincajugueteria.es/producto/dohjees-needoh/",
-          "status": "unknown",
+          "status": "error",
           "last_confirmed_status": "out_of_stock"
         }
       ]
@@ -8475,15 +8499,15 @@
       "country": "🇵🇱 Poland",
       "products": [
         {
-          "name": "Gniotek sensoryczny Schylling kostka lodu Nice Cube NeeDoh Niebieski",
+          "name": "NeeDoh gniotek sensoryczny schylling kostka lodu nice cube needoh niebieski",
           "url": "https://zabawkaiwyprawka.pl/produkt/gniotek-sensoryczny-schylling-kostka-lodu-nice-cube-needoh-niebieski",
-          "status": "out_of_stock",
+          "status": "error",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "Gniotek sensoryczny Schylling kostka lodu Nice Cube NeeDoh Różowy",
           "url": "https://zabawkaiwyprawka.pl/produkt/gniotek-sensoryczny-schylling-kostka-lodu-nice-cube-needoh-rozowy",
-          "status": "out_of_stock",
+          "status": "error",
           "last_confirmed_status": "out_of_stock"
         }
       ]
@@ -8891,37 +8915,37 @@
         {
           "name": "NeeDoh Nice Cube Swirl",
           "url": "https://www.intertoys.nl/needoh-nice-cube-swirl",
-          "status": "error",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "NeeDoh Dream Drop",
           "url": "https://www.intertoys.nl/needoh-dream-drop",
-          "status": "error",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "NeeDoh Teenie NeeDoh 3-pack",
           "url": "https://www.intertoys.nl/needoh-teenie-needoh-3-pack",
-          "status": "error",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "NeeDoh Sugar Skull Cats",
           "url": "https://www.intertoys.nl/needoh-sugar-skull-cats",
-          "status": "error",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "NeeDoh glow in the dark",
           "url": "https://www.intertoys.nl/needoh-glow-in-the-dark",
-          "status": "error",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "NeeDoh Hot Shots voetbal",
           "url": "https://www.intertoys.nl/needoh-hot-shots-voetbal",
-          "status": "error",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -8933,25 +8957,25 @@
         {
           "name": "NeeDoh coole kat",
           "url": "https://www.intertoys.nl/needoh-coole-kat",
-          "status": "error",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "NeeDoh Color Change",
           "url": "https://www.intertoys.nl/needoh-color-change",
-          "status": "error",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "NeeDoh Nice Cube",
           "url": "https://www.intertoys.nl/needoh-nice-cube",
-          "status": "error",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "Needoh Classic Needoh stressbal",
           "url": "https://www.intertoys.nl/needoh-classic-needoh-stressbal",
-          "status": "error",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         }
       ]
