@@ -1,5 +1,5 @@
 {
-  "last_checked": "19 Dec 2026, 07:58",
+  "last_checked": "19 Dec 2026, 14:06",
   "shops": [
     {
       "name": "Cogs Toys & Games",
@@ -472,24 +472,24 @@
         },
         {
           "name": "NeeDoh - Notificatie ontvangen",
-          "url": "https://www.proshop.nl/Kleine-cadeautjes-voor-kinderen/NeeDoh-Peace-O-Cake-assorted/3452275",
-          "status": "unknown",
-          "last_confirmed_status": "in_stock"
-        },
-        {
-          "name": "NeeDoh - Notificatie ontvangen",
           "url": "https://www.proshop.nl/Kleine-cadeautjes-voor-kinderen/NeeDoh-Jelly-Squish-assorted/3411627",
           "status": "unknown"
         },
         {
-          "name": "NeeDoh Gumdrop assorted NeeDoh Gumdrop is doh-licious. Non-edible gummy with a super squishy texture. Gumdrop is oversized and provides a new tactile experience when squeezed. Avai",
-          "url": "https://www.proshop.nl/Kleine-cadeautjes-voor-kinderen/NeeDoh-Gumdrop-assorted/3365103",
-          "status": "unknown",
-          "last_confirmed_status": "out_of_stock"
+          "name": "NeeDoh - Notificatie ontvangen",
+          "url": "https://www.proshop.nl/Kleine-cadeautjes-voor-kinderen/NeeDoh-Peace-O-Cake-assorted/3452275",
+          "status": "in_stock",
+          "last_confirmed_status": "in_stock"
         },
         {
           "name": "NeeDoh - Notificatie ontvangen",
           "url": "https://www.proshop.nl/Kleine-cadeautjes-voor-kinderen/NeeDoh-Fuzz-Ball-Flower-Power-1pk-assorted/3414039",
+          "status": "unknown",
+          "last_confirmed_status": "out_of_stock"
+        },
+        {
+          "name": "NeeDoh Gumdrop assorted NeeDoh Gumdrop is doh-licious. Non-edible gummy with a super squishy texture. Gumdrop is oversized and provides a new tactile experience when squeezed. Avai",
+          "url": "https://www.proshop.nl/Kleine-cadeautjes-voor-kinderen/NeeDoh-Gumdrop-assorted/3365103",
           "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
@@ -523,7 +523,7 @@
         {
           "name": "NeeDoh Jelly Dohnuts",
           "url": "https://www.proshop.nl/Kleine-cadeautjes-voor-kinderen/NeeDoh-Jelly-Dohnuts-asst-CDU/3251573",
-          "status": "unknown",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -547,13 +547,13 @@
         {
           "name": "NeeDoh Dream Drop 1-pack - assorted This drop-shaped sensory toy is filled with shimmering gel filling that you can squeeze and squish. It comes with a holder where you can place t",
           "url": "https://www.proshop.nl/Kleine-cadeautjes-voor-kinderen/NeeDoh-Dream-Drop-1-pack-assorted/3412033",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "NeeDoh Niceberg Glitter & Glow Niceberg Glitter & Glow fra Needoh – magisk klem, stræk og sjov! Klem mig! Kram mig! Jeg vender altid tilbage til min form og giver en uimodståelig, ",
           "url": "https://www.proshop.nl/Kleine-cadeautjes-voor-kinderen/NeeDoh-Niceberg-Glitter-Glow/3456451",
-          "status": "unknown",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -612,25 +612,19 @@
         {
           "name": "NeeDoh - Modtag notifikation",
           "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Peace-O-Cake-assorted/3452275",
-          "status": "unknown",
+          "status": "in_stock",
           "last_confirmed_status": "in_stock"
-        },
-        {
-          "name": "NeeDoh - Modtag notifikation",
-          "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Jelly-Squish-assorted/3411627",
-          "status": "unknown",
-          "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "NeeDoh Nice Cube assorteret Klem mig! Kram mig! Jeg vil altid vende tilbage til mit firkantede udgangspunkt. Nice Cube terningen er fyldt med en super robust klemmefornemmelse. Prø",
           "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Nice-Cube-assorteret/3391313",
-          "status": "unknown",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "NeeDoh - Modtag notifikation",
-          "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Fuzz-Ball-Wonder-Waves-1pk-assorted/3414040",
-          "status": "unknown",
+          "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Jelly-Squish-assorted/3411627",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -640,8 +634,8 @@
           "last_confirmed_status": "in_stock"
         },
         {
-          "name": "NeeDoh Niceberg Glitter & Glow Niceberg Glitter & Glow fra Needoh – magisk klem, stræk og sjov! Klem mig! Kram mig! Jeg vender altid tilbage til min form og giver en uimodståelig, ",
-          "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Niceberg-Glitter-Glow/3456451",
+          "name": "NeeDoh - Modtag notifikation",
+          "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Fuzz-Ball-Wonder-Waves-1pk-assorted/3414040",
           "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
@@ -652,14 +646,14 @@
           "last_confirmed_status": "out_of_stock"
         },
         {
-          "name": "NeeDoh - Modtag notifikation",
-          "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Nice-Cube-Swirl-assorted/3407588",
+          "name": "NeeDoh Niceberg Glitter & Glow Niceberg Glitter & Glow fra Needoh – magisk klem, stræk og sjov! Klem mig! Kram mig! Jeg vender altid tilbage til min form og giver en uimodståelig, ",
+          "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Niceberg-Glitter-Glow/3456451",
           "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
-          "name": "NeeDoh Gumdrop assorted NeeDoh Gumdrop er det doh-lectable. ej-spiselige vingummi med det superfaste squish. Gumdrop har form som en vingummi i overstørrelse og giver dig en ny fas",
-          "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Gumdrop-assorted/3365103",
+          "name": "NeeDoh - Modtag notifikation",
+          "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Nice-Cube-Swirl-assorted/3407588",
           "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
@@ -670,26 +664,20 @@
           "last_confirmed_status": "out_of_stock"
         },
         {
-          "name": "NeeDoh - Modtag notifikation",
-          "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Teenie-Nice-Ice-Baby-4-Pack/3411622",
-          "status": "unknown",
-          "last_confirmed_status": "out_of_stock"
-        },
-        {
-          "name": "NeeDoh - Modtag notifikation",
-          "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Fuzz-Ball-Flower-Power-1pk-assorted/3414039",
-          "status": "unknown",
-          "last_confirmed_status": "out_of_stock"
-        },
-        {
           "name": "NeeDoh Puff Puff Puff Puff fra NEEDOH® er en helt ny squishy. som giver følelsen af en sky. Den superbløde tekstur giver en beroglignede klemme oplevelse. mens glimmer...",
           "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Puff-Puff/3452465",
           "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
+          "name": "NeeDoh Gumdrop assorted NeeDoh Gumdrop er det doh-lectable. ej-spiselige vingummi med det superfaste squish. Gumdrop har form som en vingummi i overstørrelse og giver dig en ny fas",
+          "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Gumdrop-assorted/3365103",
+          "status": "unknown",
+          "last_confirmed_status": "out_of_stock"
+        },
+        {
           "name": "NeeDoh - Modtag notifikation",
-          "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Squeeza/3452276",
+          "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Teenie-Nice-Ice-Baby-4-Pack/3411622",
           "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
@@ -707,19 +695,13 @@
         },
         {
           "name": "NeeDoh - Modtag notifikation",
+          "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Fuzz-Ball-Flower-Power-1pk-assorted/3414039",
+          "status": "unknown",
+          "last_confirmed_status": "out_of_stock"
+        },
+        {
+          "name": "NeeDoh - Modtag notifikation",
           "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Nice-Cube-Glitter-Glow-1-pk-assorted/3407597",
-          "status": "unknown",
-          "last_confirmed_status": "out_of_stock"
-        },
-        {
-          "name": "NeeDoh Niceberg Swirl - assorted Squishy terning-fidgetlegetøj med en hvirvlende marmoreffekt",
-          "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Niceberg-Swirl-assorted/3411630",
-          "status": "unknown",
-          "last_confirmed_status": "out_of_stock"
-        },
-        {
-          "name": "NeeDoh Dream Drop 1-pack - assorted Denne dråbeformede sanselegetøj er fyldt med glitrende gel, som du kan klemme og mase. Den leveres med en holder, hvor du kan placere dråben. Fr",
-          "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Dream-Drop-1-pack-assorted/3412033",
           "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
@@ -730,9 +712,27 @@
           "last_confirmed_status": "out_of_stock"
         },
         {
+          "name": "NeeDoh Dream Drop 1-pack - assorted Denne dråbeformede sanselegetøj er fyldt med glitrende gel, som du kan klemme og mase. Den leveres med en holder, hvor du kan placere dråben. Fr",
+          "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Dream-Drop-1-pack-assorted/3412033",
+          "status": "unknown",
+          "last_confirmed_status": "out_of_stock"
+        },
+        {
+          "name": "NeeDoh Niceberg Swirl - assorted Squishy terning-fidgetlegetøj med en hvirvlende marmoreffekt",
+          "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Niceberg-Swirl-assorted/3411630",
+          "status": "unknown",
+          "last_confirmed_status": "out_of_stock"
+        },
+        {
+          "name": "NeeDoh - Modtag notifikation",
+          "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Squeeza/3452276",
+          "status": "unknown",
+          "last_confirmed_status": "out_of_stock"
+        },
+        {
           "name": "NeeDoh Fuzz Ball Critters - assorted Fuzz Ball Critters fra NEEDOH® er søde. pelsede smådyr. du kan klemme og kramme. Med NEEDOH®’s signatur Fuzz Ball-tekstur og fyldt med den lækr",
           "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Fuzz-Ball-Critters-assorted/3452469",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -748,15 +748,15 @@
           "last_confirmed_status": "out_of_stock"
         },
         {
-          "name": "NeeDoh - Modtag notifikation",
-          "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Color-Change-Cube-assorted/3411629",
+          "name": "NeeDoh Smushroom - assorted Squishy Shroom fra NEEDOH® er sjove. bløde og ekstra solide svampefigurer. som indbyder til sanselig leg. De kan klemmes. strækkes og formes igen og i..",
+          "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Smushroom-assorted/3452463",
           "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
-          "name": "NeeDoh Smushroom - assorted Squishy Shroom fra NEEDOH® er sjove. bløde og ekstra solide svampefigurer. som indbyder til sanselig leg. De kan klemmes. strækkes og formes igen og i..",
-          "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Smushroom-assorted/3452463",
-          "status": "out_of_stock",
+          "name": "NeeDoh - Modtag notifikation",
+          "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Color-Change-Cube-assorted/3411629",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -3080,6 +3080,11 @@
           "status": "unknown"
         },
         {
+          "name": "schylling mackaci kostka needoh ruzova 1 ks",
+          "url": "https://www.bavixo.cz/p/schylling-mackaci-kostka-needoh-ruzova-1-ks",
+          "status": "unknown"
+        },
+        {
           "name": "schylling needoh mackaci antistresove kocicky 3 ks",
           "url": "https://www.bavixo.cz/p/schylling-needoh-mackaci-antistresove-kocicky-3-ks",
           "status": "unknown"
@@ -3090,18 +3095,13 @@
           "status": "unknown"
         },
         {
-          "name": "schylling mackaci kostka needoh ruzova 1 ks",
-          "url": "https://www.bavixo.cz/p/schylling-mackaci-kostka-needoh-ruzova-1-ks",
+          "name": "schylling needoh mackaci kostky mini nice ice baby teenie 4 ks",
+          "url": "https://www.bavixo.cz/p/schylling-needoh-mackaci-kostky-mini-nice-ice-baby-teenie-4-ks",
           "status": "unknown"
         },
         {
           "name": "schylling needoh mackaci maxi micek fuzz ball",
           "url": "https://www.bavixo.cz/p/schylling-needoh-mackaci-maxi-micek-fuzz-ball",
-          "status": "unknown"
-        },
-        {
-          "name": "schylling needoh mackaci kostky mini nice ice baby teenie 4 ks",
-          "url": "https://www.bavixo.cz/p/schylling-needoh-mackaci-kostky-mini-nice-ice-baby-teenie-4-ks",
           "status": "unknown"
         },
         {
@@ -3215,7 +3215,7 @@
         {
           "name": "pollito cascaron needoh",
           "url": "https://juguetea.es/producto/pollito-cascaron-needoh/",
-          "status": "unknown",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -3915,7 +3915,7 @@
         {
           "name": "NeeDoh Polar Glow Penguin (EAN 0019649508433)",
           "url": "https://carturesti.ro/jucarii/jucarie-antistres-reflectorizanta-pinguin-3-culori-pret-pe-bucata-4900197246",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -3927,7 +3927,7 @@
         {
           "name": "jucarie antistres needoh nice cube mai multe culori pret pe bucata 3968616035",
           "url": "https://carturesti.ro/jucarii/jucarie-antistres-needoh-nice-cube-mai-multe-culori-pret-pe-bucata-3968616035",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -5255,8 +5255,8 @@
         {
           "name": "NeeDoh Nice Cube Swirl Super Solid Squish Stress Relieving Fidget Toy",
           "url": "https://www.toys4you.co.uk/products/needoh-nice-cube-swirl-super-solid-squish-stress-relieving-fidget-toy",
-          "status": "in_stock",
-          "last_confirmed_status": "in_stock"
+          "status": "out_of_stock",
+          "last_confirmed_status": "out_of_stock"
         }
       ]
     },
@@ -8728,32 +8728,26 @@
         {
           "name": "schylling needoh mackaci mini micky fuzz ball 3ks",
           "url": "https://www.dracek.cz/schylling-needoh-mackaci-mini-micky-fuzz-ball-3ks",
-          "status": "in_stock",
-          "last_confirmed_status": "in_stock"
+          "status": "out_of_stock",
+          "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "schylling needoh mackaci kanka sploot splat",
           "url": "https://www.dracek.cz/schylling-needoh-mackaci-kanka-sploot-splat",
-          "status": "in_stock",
-          "last_confirmed_status": "in_stock"
+          "status": "out_of_stock",
+          "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "schylling needoh mackaci kostka nice cube swirl",
           "url": "https://www.dracek.cz/schylling-needoh-mackaci-kostka-nice-cube-swirl",
-          "status": "in_stock",
-          "last_confirmed_status": "in_stock"
+          "status": "out_of_stock",
+          "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "schylling needoh mackaci antistresova kapka 1 ks",
           "url": "https://www.dracek.cz/schylling-needoh-mackaci-antistresova-kapka-1-ks",
-          "status": "in_stock",
-          "last_confirmed_status": "in_stock"
-        },
-        {
-          "name": "schylling needoh barevne mackaci micky fuzzball 4 ks",
-          "url": "https://www.dracek.cz/schylling-needoh-barevne-mackaci-micky-fuzzball-4-ks",
-          "status": "in_stock",
-          "last_confirmed_status": "in_stock"
+          "status": "out_of_stock",
+          "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "schylling needoh barevne mackaci mini micky swirl 4 ks",
@@ -8764,8 +8758,14 @@
         {
           "name": "schylling mackaci texturovany needoh gumdrop",
           "url": "https://www.dracek.cz/schylling-mackaci-texturovany-needoh-gumdrop",
-          "status": "in_stock",
-          "last_confirmed_status": "in_stock"
+          "status": "out_of_stock",
+          "last_confirmed_status": "out_of_stock"
+        },
+        {
+          "name": "schylling needoh barevne mackaci micky fuzzball 4 ks",
+          "url": "https://www.dracek.cz/schylling-needoh-barevne-mackaci-micky-fuzzball-4-ks",
+          "status": "out_of_stock",
+          "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "schylling needoh mackaci kostka nice cube candy swirl",
