@@ -1,5 +1,5 @@
 {
-  "last_checked": "23 Dec 2026, 18:01",
+  "last_checked": "23 Dec 2026, 22:56",
   "shops": [
     {
       "name": "Cogs Toys & Games",
@@ -333,7 +333,7 @@
         {
           "name": "needoh classic needoh balls 1 stuk groen.html",
           "url": "https://www.spellenrijk.nl/artikel/50650/needoh-classic-needoh-balls-1-stuk-groen.html",
-          "status": "unknown",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -559,13 +559,13 @@
         {
           "name": "NeeDoh Niceberg Glitter & Glow Niceberg Glitter & Glow fra Needoh – magisk klem, stræk og sjov! Klem mig! Kram mig! Jeg vender altid tilbage til min form og giver en uimodståelig, ",
           "url": "https://www.proshop.nl/Kleine-cadeautjes-voor-kinderen/NeeDoh-Niceberg-Glitter-Glow/3456451",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "NeeDoh Nice Icle 3 asst CDU",
           "url": "https://www.proshop.nl/Kleine-cadeautjes-voor-kinderen/NeeDoh-Nice-Icle-3-asst-CDU/3452277",
-          "status": "unknown",
+          "status": "in_stock",
           "last_confirmed_status": "in_stock"
         },
         {
@@ -595,7 +595,7 @@
         {
           "name": "NeeDoh Nice Cube assorted Hug me! Embrace me! I will always return to my square starting point. Nice Cube dice is filled with a super robust embracing feeling. Try it... It comes i",
           "url": "https://www.proshop.nl/Kleine-cadeautjes-voor-kinderen/NeeDoh-Nice-Cube-assorted/3391313",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -606,7 +606,7 @@
         {
           "name": "NeeDoh Peace O Cake 3 asst CDU",
           "url": "https://www.proshop.nl/Kleine-cadeautjes-voor-kinderen/NeeDoh-Peace-O-Cake-3-asst-CDU/3452275",
-          "status": "in_stock",
+          "status": "unknown",
           "last_confirmed_status": "in_stock"
         }
       ]
@@ -624,19 +624,19 @@
         {
           "name": "NeeDoh Nice Cube assorteret Klem mig! Kram mig! Jeg vil altid vende tilbage til mit firkantede udgangspunkt. Nice Cube terningen er fyldt med en super robust klemmefornemmelse. Prø",
           "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Nice-Cube-assorteret/3391313",
-          "status": "unknown",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "NeeDoh - Modtag notifikation",
           "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Jelly-Squish-assorted/3411627",
-          "status": "unknown",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "NeeDoh - Modtag notifikation",
           "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Nice-Icle-assorted/3452277",
-          "status": "in_stock",
+          "status": "unknown",
           "last_confirmed_status": "in_stock"
         },
         {
@@ -648,7 +648,7 @@
         {
           "name": "NeeDoh - Modtag notifikation",
           "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Nice-Ice-Baby-assorted/3388809",
-          "status": "unknown",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -690,7 +690,7 @@
         {
           "name": "NeeDoh Teenie Singles assorted Oplev de bedste NeeDoh-produkter i en lille, sjov verden! Individuel emballage med de groovigste NeeDoh-designs – saml dem alle og elsk dem! Fås i 4 ",
           "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Teenie-Singles-assorted/3365096",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -714,7 +714,7 @@
         {
           "name": "NeeDoh Dream Drop 1-pack - assorted Denne dråbeformede sanselegetøj er fyldt med glitrende gel, som du kan klemme og mase. Den leveres med en holder, hvor du kan placere dråben. Fr",
           "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Dream-Drop-1-pack-assorted/3412033",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -732,7 +732,7 @@
         {
           "name": "NeeDoh Niceberg Swirl - assorted Squishy terning-fidgetlegetøj med en hvirvlende marmoreffekt",
           "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Niceberg-Swirl-assorted/3411630",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -744,7 +744,7 @@
         {
           "name": "NeeDoh - Modtag notifikation",
           "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Nice-Cream-Cone-assorted/3452278",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -756,7 +756,7 @@
         {
           "name": "NeeDoh Fuzz Ball Critters - assorted Fuzz Ball Critters fra NEEDOH® er søde. pelsede smådyr. du kan klemme og kramme. Med NEEDOH®’s signatur Fuzz Ball-tekstur og fyldt med den lækr",
           "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Fuzz-Ball-Critters-assorted/3452469",
-          "status": "unknown",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -779,13 +779,13 @@
         {
           "name": "NeeDoh Candy Swirl Nice Cube CDU",
           "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Candy-Swirl-Nice-Cube-CDU/3452272",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "NeeDoh Teenie Cool Cats 4 Pack",
           "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Teenie-Cool-Cats-4-Pack/3411624",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -827,13 +827,13 @@
         {
           "name": "NeeDoh Nice Icle 3 asst CDU",
           "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Nice-Icle-3-asst-CDU/3452277",
-          "status": "in_stock",
+          "status": "unknown",
           "last_confirmed_status": "in_stock"
         },
         {
           "name": "NeeDoh Squeeza CDU",
           "url": "https://www.proshop.dk/Smaa-gaver-til-boern/NeeDoh-Squeeza-CDU/3452276",
-          "status": "unknown",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -3077,8 +3077,18 @@
       "country": "🇨🇿 Czech Republic",
       "products": [
         {
+          "name": "schylling needoh mackaci antistresovy micek",
+          "url": "https://www.bavixo.cz/p/schylling-needoh-mackaci-antistresovy-micek",
+          "status": "unknown"
+        },
+        {
           "name": "schylling needoh mackaci kanka sploot splat",
           "url": "https://www.bavixo.cz/p/schylling-needoh-mackaci-kanka-sploot-splat",
+          "status": "unknown"
+        },
+        {
+          "name": "schylling mackaci texturovany needoh 1 ks",
+          "url": "https://www.bavixo.cz/p/schylling-mackaci-texturovany-needoh-1-ks",
           "status": "unknown"
         },
         {
@@ -3107,6 +3117,21 @@
           "status": "unknown"
         },
         {
+          "name": "schylling needoh mackaci kostka nice berg swirl",
+          "url": "https://www.bavixo.cz/p/schylling-needoh-mackaci-kostka-nice-berg-swirl",
+          "status": "unknown"
+        },
+        {
+          "name": "schylling needoh mackaci kostka teenie nice ice baby",
+          "url": "https://www.bavixo.cz/p/schylling-needoh-mackaci-kostka-teenie-nice-ice-baby",
+          "status": "unknown"
+        },
+        {
+          "name": "schylling needoh barevne mackaci micky fuzz ball 4 ks",
+          "url": "https://www.bavixo.cz/p/schylling-needoh-barevne-mackaci-micky-fuzz-ball-4-ks",
+          "status": "unknown"
+        },
+        {
           "name": "schylling needoh mackaci kostky mini nice ice baby teenie 4 ks",
           "url": "https://www.bavixo.cz/p/schylling-needoh-mackaci-kostky-mini-nice-ice-baby-teenie-4-ks",
           "status": "unknown"
@@ -3119,11 +3144,6 @@
         {
           "name": "schylling mackaci kostka needoh ruzova 1 ks",
           "url": "https://www.bavixo.cz/p/schylling-mackaci-kostka-needoh-ruzova-1-ks",
-          "status": "unknown"
-        },
-        {
-          "name": "schylling mackaci texturovany needoh 1 ks",
-          "url": "https://www.bavixo.cz/p/schylling-mackaci-texturovany-needoh-1-ks",
           "status": "unknown"
         },
         {
@@ -5021,6 +5041,24 @@
           "url": "https://www.bigjigstoys.co.uk/products/needoh-cloud-pleaser-syppnd",
           "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
+        },
+        {
+          "name": "RETAIL Nice Cube Needoh - Damaged Box",
+          "url": "https://www.bigjigstoys.co.uk/products/nice-cube-needoh-sold-individually-damaged-box",
+          "status": "out_of_stock",
+          "last_confirmed_status": "out_of_stock"
+        },
+        {
+          "name": "Needoh Teenie Sparkle Hearts - Damaged Box",
+          "url": "https://www.bigjigstoys.co.uk/products/needoh-teenie-sparkle-hearts-damaged-box-x-rtsysphtnd26",
+          "status": "out_of_stock",
+          "last_confirmed_status": "out_of_stock"
+        },
+        {
+          "name": "Niceberg Needoh - Damaged Box",
+          "url": "https://www.bigjigstoys.co.uk/products/niceberg-needoh-damaged-box-x-rtsysncbnd",
+          "status": "out_of_stock",
+          "last_confirmed_status": "out_of_stock"
         }
       ]
     },
@@ -5281,8 +5319,8 @@
         {
           "name": "NeeDoh Fidget Toy Bundle – Pack of 5 Sensory Stress Toys | Perfect Christmas Gift for Kids",
           "url": "https://www.toys4you.co.uk/products/needoh-fidget-toy-bundle-pack-of-5-sensory-stress-toys-perfect-christmas-gift-for-kids",
-          "status": "in_stock",
-          "last_confirmed_status": "in_stock"
+          "status": "out_of_stock",
+          "last_confirmed_status": "out_of_stock"
         }
       ]
     },
@@ -8446,7 +8484,7 @@
         {
           "name": "NeeDoh 32638 mello mallo needoh niebiesko granatowy gniotek zmieniajacy kolor pod wplywem slonca schylling symmndnieb schylling.html",
           "url": "https://edukatorek.pl/drobiazgi/32638-mello-mallo-needoh-niebiesko-granatowy-gniotek-zmieniajacy-kolor-pod-wplywem-slonca-schylling-symmndnieb-schylling.html",
-          "status": "unknown"
+          "status": "error"
         }
       ]
     },
