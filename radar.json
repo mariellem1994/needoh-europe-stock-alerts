@@ -1,5 +1,5 @@
 {
-  "last_checked": "28 Dec 2026, 11:31",
+  "last_checked": "28 Dec 2026, 22:06",
   "shops": [
     {
       "name": "Cogs Toys & Games",
@@ -418,12 +418,6 @@
       "country": "🇳🇱 Netherlands",
       "products": [
         {
-          "name": "NeeDoh Niceberg Swirl",
-          "url": "https://www.internet-speelgoedwinkel.nl/niceberg-swirl.html",
-          "status": "in_stock",
-          "last_confirmed_status": "in_stock"
-        },
-        {
           "name": "NeeDoh Teenie Singels Assorti",
           "url": "https://www.internet-speelgoedwinkel.nl/teenie-singels-assorti.html",
           "status": "in_stock",
@@ -439,6 +433,12 @@
           "name": "NeeDoh Nice Ice Baby",
           "url": "https://www.internet-speelgoedwinkel.nl/nice-ice-baby.html",
           "status": "in_stock",
+          "last_confirmed_status": "in_stock"
+        },
+        {
+          "name": "NeeDoh Niceberg Swirl",
+          "url": "https://www.internet-speelgoedwinkel.nl/niceberg-swirl.html",
+          "status": "unknown",
           "last_confirmed_status": "in_stock"
         },
         {
@@ -3123,8 +3123,8 @@
           "status": "unknown"
         },
         {
-          "name": "schylling needoh mackaci maxi micek fuzz ball",
-          "url": "https://www.bavixo.cz/p/schylling-needoh-mackaci-maxi-micek-fuzz-ball",
+          "name": "schylling mackaci kostka needoh ruzova 1 ks",
+          "url": "https://www.bavixo.cz/p/schylling-mackaci-kostka-needoh-ruzova-1-ks",
           "status": "unknown"
         },
         {
@@ -3138,6 +3138,11 @@
           "status": "unknown"
         },
         {
+          "name": "schylling needoh mackaci maxi micek fuzz ball",
+          "url": "https://www.bavixo.cz/p/schylling-needoh-mackaci-maxi-micek-fuzz-ball",
+          "status": "unknown"
+        },
+        {
           "name": "schylling needoh mackaci kostky mini nice ice baby teenie 4 ks",
           "url": "https://www.bavixo.cz/p/schylling-needoh-mackaci-kostky-mini-nice-ice-baby-teenie-4-ks",
           "status": "unknown"
@@ -3145,11 +3150,6 @@
         {
           "name": "schylling needoh barevne mackaci mini micky swirl 4 ks",
           "url": "https://www.bavixo.cz/p/schylling-needoh-barevne-mackaci-mini-micky-swirl-4-ks",
-          "status": "unknown"
-        },
-        {
-          "name": "schylling mackaci kostka needoh ruzova 1 ks",
-          "url": "https://www.bavixo.cz/p/schylling-mackaci-kostka-needoh-ruzova-1-ks",
           "status": "unknown"
         },
         {
@@ -3886,7 +3886,7 @@
         {
           "name": "NEEDOH Nice Cube puristeltava lelu, erilaisia",
           "url": "https://www.prisma.fi/tuotteet/110701502/needoh-nice-cube-puristeltava-lelu-erilaisia-110701502",
-          "status": "unknown",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -5855,8 +5855,8 @@
         {
           "name": "NeeDoh Nice Berg 3.5\" - Swirl - Glitter & Glow - Jumbo Nice Cube Blue - Sensory Squishy Fidget Toy For Stress Relief",
           "url": "https://jukupop.com/products/needoh-nice-berg-3-5-jumbo-nice-cube-blue-sensory-squishy-fidget-toy-for-stress-relief",
-          "status": "out_of_stock",
-          "last_confirmed_status": "out_of_stock"
+          "status": "in_stock",
+          "last_confirmed_status": "in_stock"
         },
         {
           "name": "NeeDoh Nice Cube Anti Stress Sensory ADHD Fidget Toy, 3 Translucent Colors (1 sent), Non-toxic Maltose Sugar",
@@ -6315,7 +6315,7 @@
         {
           "name": "Needoh Snow Ball Crunch",
           "url": "https://www.rooleo.shop/products/needoh-snow-ball-crunch",
-          "status": "out_of_stock",
+          "status": "error",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -6333,7 +6333,7 @@
         {
           "name": "NeeDoh Teenie Singles",
           "url": "https://www.rooleo.shop/products/needoh-teenie-singles",
-          "status": "out_of_stock",
+          "status": "error",
           "last_confirmed_status": "out_of_stock"
         },
         {
