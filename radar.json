@@ -1,5 +1,5 @@
 {
-  "last_checked": "29 Dec 2026, 12:42",
+  "last_checked": "29 Dec 2026, 20:10",
   "shops": [
     {
       "name": "Cogs Toys & Games",
@@ -5417,8 +5417,8 @@
         {
           "name": "NeeDoh Jelly Squish",
           "url": "https://thekidcollective.co.uk/products/needoh-jelly-squish",
-          "status": "in_stock",
-          "last_confirmed_status": "in_stock"
+          "status": "out_of_stock",
+          "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "NeeDoh Fuzz Ball Wonder Waves",
