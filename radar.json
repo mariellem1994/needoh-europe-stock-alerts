@@ -1,5 +1,5 @@
 {
-  "last_checked": "29 Dec 2026, 20:10",
+  "last_checked": "30 Dec 2026, 01:35",
   "shops": [
     {
       "name": "Cogs Toys & Games",
@@ -3248,13 +3248,13 @@
         {
           "name": "setas needoh",
           "url": "https://juguetea.es/producto/setas-needoh/",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "pollito cascaron needoh",
           "url": "https://juguetea.es/producto/pollito-cascaron-needoh/",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -5909,8 +5909,8 @@
         {
           "name": "NeeDoh® Nice-sicle",
           "url": "https://jukupop.com/products/needoh®-nice-sicle",
-          "status": "out_of_stock",
-          "last_confirmed_status": "out_of_stock"
+          "status": "in_stock",
+          "last_confirmed_status": "in_stock"
         },
         {
           "name": "NeeDoh® Fuzz Ball Wild Cats",
@@ -5961,8 +5961,8 @@
         {
           "name": "NeeDoh Teenie Fuzz Ball (3 Pack)- Mini Fuzzy Sensory Toy",
           "url": "https://jukupop.com/products/needoh-teenie-fuzz-ball-3-pack-mini-fuzzy-sensory-toy",
-          "status": "out_of_stock",
-          "last_confirmed_status": "out_of_stock"
+          "status": "in_stock",
+          "last_confirmed_status": "in_stock"
         },
         {
           "name": "Needoh Rainboh Teenie Fidget Toy - Stress Relief Toy for Kids & Adults - Rainbow Set of 6 Sensory Balls",
