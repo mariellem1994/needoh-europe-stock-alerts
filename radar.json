@@ -1,5 +1,5 @@
 {
-  "last_checked": "30 Dec 2026, 16:06",
+  "last_checked": "30 Dec 2026, 22:18",
   "shops": [
     {
       "name": "Cogs Toys & Games",
@@ -3176,7 +3176,7 @@
           "last_confirmed_status": "out_of_stock"
         },
         {
-          "name": "4650705 needoh swirl teenie 4st",
+          "name": "NeeDoh - Nieuw",
           "url": "https://www.thimbletoys.com/nl/merken/needoh/detail/4650705-needoh-swirl-teenie---4st-",
           "status": "in_stock",
           "last_confirmed_status": "in_stock"
@@ -3872,12 +3872,6 @@
           "status": "unknown"
         },
         {
-          "name": "Needoh Teenie Nice Ice Baby 4 -Pack",
-          "url": "https://www.prisma.fi/tuotteet/111307710/needoh-teenie-nice-ice-baby-4-pack-111307710",
-          "status": "unknown",
-          "last_confirmed_status": "out_of_stock"
-        },
-        {
           "name": "NEEDOH puristelulelu Jelly Squish",
           "url": "https://www.prisma.fi/tuotteet/111211361/needoh-puristelulelu-jelly-squish-111211361",
           "status": "unknown",
@@ -3900,6 +3894,12 @@
           "url": "https://www.prisma.fi/tuotteet/111307702/needoh-puristelulelu-nice-icle-111307702",
           "status": "in_stock",
           "last_confirmed_status": "in_stock"
+        },
+        {
+          "name": "Needoh Teenie Nice Ice Baby 4 -Pack",
+          "url": "https://www.prisma.fi/tuotteet/111307710/needoh-teenie-nice-ice-baby-4-pack-111307710",
+          "status": "unknown",
+          "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "NEEDOH Nice Cube puristeltava lelu, erilaisia",
@@ -4961,8 +4961,8 @@
         {
           "name": "NeeDoh Jelly-Squish Super Solid Squish Jellyfish Fidget Toy",
           "url": "https://www.bigjigstoys.co.uk/products/jelly-squish-needoh-rtsyjsnd",
-          "status": "in_stock",
-          "last_confirmed_status": "in_stock"
+          "status": "out_of_stock",
+          "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "NeeDoh Color Change Cube - Colour Changing Fidget Toy for Kids Sensory Play",
@@ -5927,8 +5927,8 @@
         {
           "name": "NeeDoh® Nice-sicle",
           "url": "https://jukupop.com/products/needoh®-nice-sicle",
-          "status": "out_of_stock",
-          "last_confirmed_status": "out_of_stock"
+          "status": "in_stock",
+          "last_confirmed_status": "in_stock"
         },
         {
           "name": "NeeDoh® Fuzz Ball Wild Cats",
@@ -5979,14 +5979,25 @@
         {
           "name": "NeeDoh Teenie Fuzz Ball (3 Pack)- Mini Fuzzy Sensory Toy",
           "url": "https://jukupop.com/products/needoh-teenie-fuzz-ball-3-pack-mini-fuzzy-sensory-toy",
-          "status": "in_stock",
-          "last_confirmed_status": "in_stock"
+          "status": "out_of_stock",
+          "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "Needoh Rainboh Teenie Fidget Toy - Stress Relief Toy for Kids & Adults - Rainbow Set of 6 Sensory Balls",
           "url": "https://jukupop.com/products/needoh-rainboh-teenie-fidget-toy-stress-relief-toy-for-kids-adults-rainbow-set-of-6-sensory-balls",
           "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
+        },
+        {
+          "name": "NeeDoh® Classic Groovy Glob Sensory Stress Ball",
+          "url": "https://jukupop.com/products/needoh®-classic-groovy-glob-sensory-stress-ball",
+          "status": "in_stock",
+          "last_confirmed_status": "in_stock"
+        },
+        {
+          "name": "NeeDoh® Classic Groovy Glob Sensory Stress Ball",
+          "url": "https://jukupop.com/products/needoh%C2%AE-classic-groovy-glob-sensory-stress-ball",
+          "status": "unknown"
         }
       ]
     },
@@ -8712,8 +8723,8 @@
         {
           "name": "Schylling gniotki piłki sportowe Hot Shots Teenie Needoh 4 szt.",
           "url": "https://zosiu.pl/pl/p/Schylling-gniotki-pilki-sportowe-Hot-Shots-Teenie-Needoh-4-szt./16017",
-          "status": "out_of_stock",
-          "last_confirmed_status": "out_of_stock"
+          "status": "in_stock",
+          "last_confirmed_status": "in_stock"
         },
         {
           "name": "Schylling gniotki Kotki sensoryczne 4 szt. Cool Cats Teenie Needoh",
@@ -8736,8 +8747,8 @@
         {
           "name": "Nice Cube NeeDoh plastyczny gniotek kostka lodu brokatowy świecący 1 szt. Schylling",
           "url": "https://zosiu.pl/pl/p/Nice-Cube-NeeDoh-plastyczny-gniotek-kostka-lodu-brokatowy-swiecacy-1-szt.-Schylling/16467",
-          "status": "out_of_stock",
-          "last_confirmed_status": "out_of_stock"
+          "status": "in_stock",
+          "last_confirmed_status": "in_stock"
         },
         {
           "name": "Gniotek meteoryt NeeDoh LED świecący lawa 1 szt. kostka wulkaniczna magma",
