@@ -1,5 +1,5 @@
 {
-  "last_checked": "30 Dec 2026, 08:06",
+  "last_checked": "30 Dec 2026, 16:06",
   "shops": [
     {
       "name": "Cogs Toys & Games",
@@ -424,6 +424,12 @@
           "last_confirmed_status": "in_stock"
         },
         {
+          "name": "NeeDoh Niceberg Swirl",
+          "url": "https://www.internet-speelgoedwinkel.nl/niceberg-swirl.html",
+          "status": "in_stock",
+          "last_confirmed_status": "in_stock"
+        },
+        {
           "name": "NeeDoh Teenie Swirl Multi-Pack",
           "url": "https://www.internet-speelgoedwinkel.nl/teenie-swirl.html",
           "status": "in_stock",
@@ -436,9 +442,9 @@
           "last_confirmed_status": "in_stock"
         },
         {
-          "name": "NeeDoh Niceberg Swirl",
-          "url": "https://www.internet-speelgoedwinkel.nl/niceberg-swirl.html",
-          "status": "unknown",
+          "name": "NeeDoh Super Fuzz Ball",
+          "url": "https://www.internet-speelgoedwinkel.nl/super-fuzz-ball.html",
+          "status": "in_stock",
           "last_confirmed_status": "in_stock"
         },
         {
@@ -2258,12 +2264,6 @@
           "last_confirmed_status": "out_of_stock"
         },
         {
-          "name": "Needoh - Nice Cube",
-          "url": "https://kenblack.ie/products/needoh-nice-cube",
-          "status": "in_stock",
-          "last_confirmed_status": "in_stock"
-        },
-        {
           "name": "Needoh Jelly Squish - Stretchy Jellyfish Toy With Glitter Filling, Sensory Toys",
           "url": "https://kenblack.ie/products/needoh-jelly-squish-stretchy-jellyfish-toy-with-glitter-filling-sensory-toys",
           "status": "out_of_stock",
@@ -2382,6 +2382,12 @@
           "url": "https://kenblack.ie/products/needoh-rainbow-teenie-6-pack",
           "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
+        },
+        {
+          "name": "Needoh - Nice Cube",
+          "url": "https://kenblack.ie/products/needoh-nice-cube",
+          "status": "unknown",
+          "last_confirmed_status": "in_stock"
         },
         {
           "name": "Super Needoh Fuzz Ball Fidget Toy Assortment",
@@ -3166,6 +3172,18 @@
         {
           "name": "Needoh",
           "url": "https://www.thimbletoys.com/nl/merken/needoh",
+          "status": "out_of_stock",
+          "last_confirmed_status": "out_of_stock"
+        },
+        {
+          "name": "4650705 needoh swirl teenie 4st",
+          "url": "https://www.thimbletoys.com/nl/merken/needoh/detail/4650705-needoh-swirl-teenie---4st-",
+          "status": "in_stock",
+          "last_confirmed_status": "in_stock"
+        },
+        {
+          "name": "4650670 needoh gumdrop needoh",
+          "url": "https://www.thimbletoys.com/nl/merken/needoh/detail/4650670-needoh---gumdrop-needoh",
           "status": "in_stock",
           "last_confirmed_status": "in_stock"
         }
@@ -4063,8 +4081,8 @@
         {
           "name": "Needoh cool kittens 4 pac 9,95 €",
           "url": "https://lelupartanen.fi/88318/needoh-cool-kittens-4-pac",
-          "status": "in_stock",
-          "last_confirmed_status": "in_stock"
+          "status": "out_of_stock",
+          "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "Needoh nice-icle 8,95 €",
@@ -4943,8 +4961,8 @@
         {
           "name": "NeeDoh Jelly-Squish Super Solid Squish Jellyfish Fidget Toy",
           "url": "https://www.bigjigstoys.co.uk/products/jelly-squish-needoh-rtsyjsnd",
-          "status": "out_of_stock",
-          "last_confirmed_status": "out_of_stock"
+          "status": "in_stock",
+          "last_confirmed_status": "in_stock"
         },
         {
           "name": "NeeDoh Color Change Cube - Colour Changing Fidget Toy for Kids Sensory Play",
@@ -5909,8 +5927,8 @@
         {
           "name": "NeeDoh® Nice-sicle",
           "url": "https://jukupop.com/products/needoh®-nice-sicle",
-          "status": "in_stock",
-          "last_confirmed_status": "in_stock"
+          "status": "out_of_stock",
+          "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "NeeDoh® Fuzz Ball Wild Cats",
