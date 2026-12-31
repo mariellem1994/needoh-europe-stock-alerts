@@ -1,5 +1,5 @@
 {
-  "last_checked": "31 Dec 2026, 02:49",
+  "last_checked": "31 Dec 2026, 09:46",
   "shops": [
     {
       "name": "Cogs Toys & Games",
@@ -3872,10 +3872,16 @@
           "status": "unknown"
         },
         {
-          "name": "NEEDOH puristelulelu Jelly Squish",
-          "url": "https://www.prisma.fi/tuotteet/111211361/needoh-puristelulelu-jelly-squish-111211361",
+          "name": "Needoh Teenie Nice Ice Baby 4 -Pack",
+          "url": "https://www.prisma.fi/tuotteet/111307710/needoh-teenie-nice-ice-baby-4-pack-111307710",
           "status": "unknown",
           "last_confirmed_status": "out_of_stock"
+        },
+        {
+          "name": "NEEDOH puristelulelu Jelly Squish",
+          "url": "https://www.prisma.fi/tuotteet/111211361/needoh-puristelulelu-jelly-squish-111211361",
+          "status": "in_stock",
+          "last_confirmed_status": "in_stock"
         },
         {
           "name": "Needoh Nice berg Swirl",
@@ -3894,12 +3900,6 @@
           "url": "https://www.prisma.fi/tuotteet/111307702/needoh-puristelulelu-nice-icle-111307702",
           "status": "in_stock",
           "last_confirmed_status": "in_stock"
-        },
-        {
-          "name": "Needoh Teenie Nice Ice Baby 4 -Pack",
-          "url": "https://www.prisma.fi/tuotteet/111307710/needoh-teenie-nice-ice-baby-4-pack-111307710",
-          "status": "unknown",
-          "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "NEEDOH Nice Cube puristeltava lelu, erilaisia",
@@ -8776,91 +8776,91 @@
         {
           "name": "Schylling: gniotek sensoryczny brokatowy, świecący – Glitter & Glow Nice Cube Needoh",
           "url": "https://piccolotesoro.pl/produkt/schylling-gniotek-sensoryczny-brokatowy-swiecacy-glitter-glow-nice-cube-needoh/",
-          "status": "error",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "Schylling: zestaw 4 gniotków sensorycznych PIŁKI / Hot Shots Teenie Needoh",
           "url": "https://piccolotesoro.pl/produkt/schylling-zestaw-4-gniotkow-sensorycznych-pilki-hot-shots-teenie-needoh/",
-          "status": "error",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "Schylling: gniotek sensoryczny PIANKA zmieniająca kolor / Mello Mallo Needoh",
           "url": "https://piccolotesoro.pl/produkt/schylling-gniotek-sensoryczny-pianka-zmieniajaca-kolor-mello-mallo-needoh/",
-          "status": "error",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "Schylling: gniotek sensoryczny mega KOSTKA LODU / Niceberg Needoh",
           "url": "https://piccolotesoro.pl/produkt/schylling-gniotek-sensoryczny-mega-kostka-lodu-niceberg-needoh/",
-          "status": "error",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "Schylling: gniotek sensoryczny KOSTKA LODU / Nice Cube Needoh",
           "url": "https://piccolotesoro.pl/produkt/schylling-gniotek-sensoryczny-kostka-lodu-nice-cube-needoh/",
-          "status": "error",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "Schylling: gniotek sensoryczny ŚWIECĄCY DUSZEK / Glowy Ghost Needoh",
           "url": "https://piccolotesoro.pl/produkt/schylling-gniotek-sensoryczny-swiecacy-duszek-glowy-ghost-needoh/",
-          "status": "error",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "Schylling: gniotek sensoryczny KULA ŚNIEGOWA / Snow Ball NeeDoh",
           "url": "https://piccolotesoro.pl/produkt/schylling-gniotek-sensoryczny-kula-sniegowa-snow-ball-needoh/",
-          "status": "error",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "Schylling: gniotki sensoryczne 3 szt. / Teenie NeeDoh",
           "url": "https://piccolotesoro.pl/produkt/schylling-gniotki-sensoryczne-3-szt-teenie-needoh/",
-          "status": "error",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "Schylling: gniotek sensoryczny MARMURKOWY / Marbleez Needoh",
           "url": "https://piccolotesoro.pl/produkt/schylling-gniotek-sensoryczny-marmurkowy-marbleez-needoh/",
-          "status": "error",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "Schylling: gniotek sensoryczny KROPLA WODY / Dream Drop NeeDoh",
           "url": "https://piccolotesoro.pl/produkt/schylling-gniotek-sensoryczny-kropla-wody-dream-drop-needoh/",
-          "status": "error",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "Schylling: gniotek sensoryczny MINI Teenie Singles Needoh 1 sztuka",
           "url": "https://piccolotesoro.pl/produkt/schylling-gniotek-sensoryczny-mini-klasyczny-teenie-singles-needoh/",
-          "status": "error",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "Schylling: gniotek sensoryczny ŚWINKA / Dig It Pig Needoh",
           "url": "https://piccolotesoro.pl/produkt/schylling-gniotek-sensoryczny-swinka-dig-it-pig-needoh/",
-          "status": "error",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "Schylling: gniotki sensoryczne 3 serduszka / NeeDoh Squeeze Heart",
           "url": "https://piccolotesoro.pl/produkt/schylling-gniotki-sensoryczne-3-serduszka-needoh-squeeze-heart/",
-          "status": "error",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "Schylling: gniotek sensoryczny SERCE / NeeDoh Squeeze Heart",
           "url": "https://piccolotesoro.pl/produkt/schylling-gniotek-sensoryczny-serce-needoh-squeeze-heart/",
-          "status": "error",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "Schylling: zestaw tęczowych gniotków sensorycznych / Rainbow Teenie Needoh",
           "url": "https://piccolotesoro.pl/produkt/schylling-zestaw-teczowych-gniotow-sensorycznych-rainbow-teenie-needoh/",
-          "status": "error",
+          "status": "out_of_stock",
           "last_confirmed_status": "out_of_stock"
         }
       ]
