@@ -1,170 +1,170 @@
 {
-  "last_checked": "01 Jan 2027, 04:03",
+  "last_checked": "01 Jan 2027, 11:40",
   "shops": [
     {
       "name": "Cogs Toys & Games",
       "country": "🇮🇪 Ireland",
       "products": [
         {
-          "name": "Teenie NeeDoh Cool Cats 3 Pack",
+          "name": "teenie needoh cool cats 3 pack 1",
           "url": "https://www.cogstoysandgames.ie/products/teenie-needoh-cool-cats-3-pack-1",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
-          "name": "Super NeeDoh Fuzz Ball",
+          "name": "super needoh fuzz ball",
           "url": "https://www.cogstoysandgames.ie/products/super-needoh-fuzz-ball",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
-          "name": "Teenie NeeDoh Fuzz Ball Multi Pack",
+          "name": "teenie needoh fuzz ball multi pack 1",
           "url": "https://www.cogstoysandgames.ie/products/teenie-needoh-fuzz-ball-multi-pack-1",
-          "status": "out_of_stock",
+          "status": "unknown",
+          "last_confirmed_status": "out_of_stock"
+        },
+        {
+          "name": "needoh nice berg swirl",
+          "url": "https://www.cogstoysandgames.ie/products/needoh-nice-berg-swirl",
+          "status": "unknown",
+          "last_confirmed_status": "out_of_stock"
+        },
+        {
+          "name": "needoh nice berg glitter glow",
+          "url": "https://www.cogstoysandgames.ie/products/needoh-nice-berg-glitter-glow",
+          "status": "unknown",
+          "last_confirmed_status": "out_of_stock"
+        },
+        {
+          "name": "needoh colour change cube copy",
+          "url": "https://www.cogstoysandgames.ie/products/needoh-colour-change-cube-copy",
+          "status": "unknown",
+          "last_confirmed_status": "out_of_stock"
+        },
+        {
+          "name": "needoh colour change cube",
+          "url": "https://www.cogstoysandgames.ie/products/needoh-colour-change-cube",
+          "status": "unknown",
+          "last_confirmed_status": "out_of_stock"
+        },
+        {
+          "name": "needoh fuzz ball wonder waves 1",
+          "url": "https://www.cogstoysandgames.ie/products/needoh-fuzz-ball-wonder-waves-1",
+          "status": "unknown",
+          "last_confirmed_status": "out_of_stock"
+        },
+        {
+          "name": "needoh good vibes only squishy fidget toy",
+          "url": "https://www.cogstoysandgames.ie/products/needoh-good-vibes-only-squishy-fidget-toy",
+          "status": "unknown",
+          "last_confirmed_status": "out_of_stock"
+        },
+        {
+          "name": "needoh sparkle hearts",
+          "url": "https://www.cogstoysandgames.ie/products/needoh-sparkle-hearts",
+          "status": "unknown",
+          "last_confirmed_status": "out_of_stock"
+        },
+        {
+          "name": "needoh golden egg hunt",
+          "url": "https://www.cogstoysandgames.ie/products/needoh-golden-egg-hunt",
+          "status": "unknown",
+          "last_confirmed_status": "out_of_stock"
+        },
+        {
+          "name": "needoh jelly hops",
+          "url": "https://www.cogstoysandgames.ie/products/needoh-jelly-hops",
+          "status": "unknown",
+          "last_confirmed_status": "out_of_stock"
+        },
+        {
+          "name": "needoh snow ball",
+          "url": "https://www.cogstoysandgames.ie/products/needoh-snow-ball",
+          "status": "unknown",
+          "last_confirmed_status": "out_of_stock"
+        },
+        {
+          "name": "needoh nice ice baby",
+          "url": "https://www.cogstoysandgames.ie/products/needoh-nice-ice-baby",
+          "status": "unknown",
+          "last_confirmed_status": "out_of_stock"
+        },
+        {
+          "name": "needoh fuzz ball flower power",
+          "url": "https://www.cogstoysandgames.ie/products/needoh-fuzz-ball-flower-power",
+          "status": "unknown",
+          "last_confirmed_status": "out_of_stock"
+        },
+        {
+          "name": "needoh nice cube glow",
+          "url": "https://www.cogstoysandgames.ie/products/needoh-nice-cube-glow",
+          "status": "unknown",
+          "last_confirmed_status": "out_of_stock"
+        },
+        {
+          "name": "needoh swirl the groovy glob",
+          "url": "https://www.cogstoysandgames.ie/products/needoh-swirl-the-groovy-glob",
+          "status": "unknown",
+          "last_confirmed_status": "out_of_stock"
+        },
+        {
+          "name": "needoh sugar skull cats",
+          "url": "https://www.cogstoysandgames.ie/products/needoh-sugar-skull-cats",
+          "status": "unknown",
+          "last_confirmed_status": "out_of_stock"
+        },
+        {
+          "name": "needoh groovy ghost",
+          "url": "https://www.cogstoysandgames.ie/products/needoh-groovy-ghost",
+          "status": "unknown",
+          "last_confirmed_status": "out_of_stock"
+        },
+        {
+          "name": "needoh ginger glowman",
+          "url": "https://www.cogstoysandgames.ie/products/needoh-ginger-glowman",
+          "status": "unknown",
+          "last_confirmed_status": "out_of_stock"
+        },
+        {
+          "name": "super needoh ripples",
+          "url": "https://www.cogstoysandgames.ie/products/super-needoh-ripples",
+          "status": "unknown",
+          "last_confirmed_status": "out_of_stock"
+        },
+        {
+          "name": "needoh dig it pig",
+          "url": "https://www.cogstoysandgames.ie/products/needoh-dig-it-pig",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "Teenie Nee Hot Shots",
           "url": "https://www.cogstoysandgames.ie/products/teenie-nee-hot-shots",
-          "status": "out_of_stock",
-          "last_confirmed_status": "out_of_stock"
-        },
-        {
-          "name": "NeeDoh Nice Berg Swirl",
-          "url": "https://www.cogstoysandgames.ie/products/needoh-nice-berg-swirl",
-          "status": "out_of_stock",
-          "last_confirmed_status": "out_of_stock"
-        },
-        {
-          "name": "NeeDoh Nice Berg Glitter & Glow",
-          "url": "https://www.cogstoysandgames.ie/products/needoh-nice-berg-glitter-glow",
-          "status": "out_of_stock",
-          "last_confirmed_status": "out_of_stock"
-        },
-        {
-          "name": "NeeDoh Fuzz Ball Velvet Squeeze (Colors May Vary)",
-          "url": "https://www.cogstoysandgames.ie/products/needoh-colour-change-cube-copy",
-          "status": "out_of_stock",
-          "last_confirmed_status": "out_of_stock"
-        },
-        {
-          "name": "NeeDoh Colour Change Cube",
-          "url": "https://www.cogstoysandgames.ie/products/needoh-colour-change-cube",
-          "status": "out_of_stock",
-          "last_confirmed_status": "out_of_stock"
-        },
-        {
-          "name": "Needoh Fuzz Ball Wonder Waves",
-          "url": "https://www.cogstoysandgames.ie/products/needoh-fuzz-ball-wonder-waves-1",
-          "status": "out_of_stock",
-          "last_confirmed_status": "out_of_stock"
-        },
-        {
-          "name": "NeeDoh Good Vibes Only Squishy Fidget Toy",
-          "url": "https://www.cogstoysandgames.ie/products/needoh-good-vibes-only-squishy-fidget-toy",
-          "status": "out_of_stock",
-          "last_confirmed_status": "out_of_stock"
-        },
-        {
-          "name": "NeeDoh Teenie Sparkle Squeeze Hearts – Glitter Sensory Fidget Toy (3 Pack)",
-          "url": "https://www.cogstoysandgames.ie/products/needoh-sparkle-hearts",
-          "status": "out_of_stock",
-          "last_confirmed_status": "out_of_stock"
-        },
-        {
-          "name": "NeeDoh Golden Egg Hunt",
-          "url": "https://www.cogstoysandgames.ie/products/needoh-golden-egg-hunt",
-          "status": "out_of_stock",
-          "last_confirmed_status": "out_of_stock"
-        },
-        {
-          "name": "NeeDoh Jelly Hops",
-          "url": "https://www.cogstoysandgames.ie/products/needoh-jelly-hops",
-          "status": "out_of_stock",
-          "last_confirmed_status": "out_of_stock"
-        },
-        {
-          "name": "NeeDoh Christmas Snow Globe Fidget",
-          "url": "https://www.cogstoysandgames.ie/products/needoh-snow-ball",
-          "status": "out_of_stock",
-          "last_confirmed_status": "out_of_stock"
-        },
-        {
-          "name": "Needoh Nice Ice Baby",
-          "url": "https://www.cogstoysandgames.ie/products/needoh-nice-ice-baby",
-          "status": "out_of_stock",
-          "last_confirmed_status": "out_of_stock"
-        },
-        {
-          "name": "NeeDoh Fuzz Ball Flower Power",
-          "url": "https://www.cogstoysandgames.ie/products/needoh-fuzz-ball-flower-power",
-          "status": "out_of_stock",
-          "last_confirmed_status": "out_of_stock"
-        },
-        {
-          "name": "NeeDoh Nice Cube Glow",
-          "url": "https://www.cogstoysandgames.ie/products/needoh-nice-cube-glow",
-          "status": "out_of_stock",
-          "last_confirmed_status": "out_of_stock"
-        },
-        {
-          "name": "NeeDoh Teenie Singles",
-          "url": "https://www.cogstoysandgames.ie/products/needoh-swirl-the-groovy-glob",
-          "status": "out_of_stock",
-          "last_confirmed_status": "out_of_stock"
-        },
-        {
-          "name": "NeeDoh Sugar Skull Cats",
-          "url": "https://www.cogstoysandgames.ie/products/needoh-sugar-skull-cats",
-          "status": "out_of_stock",
-          "last_confirmed_status": "out_of_stock"
-        },
-        {
-          "name": "NeeDoh Groovy Ghost",
-          "url": "https://www.cogstoysandgames.ie/products/needoh-groovy-ghost",
-          "status": "out_of_stock",
-          "last_confirmed_status": "out_of_stock"
-        },
-        {
-          "name": "NeeDoh Ginger Glowman",
-          "url": "https://www.cogstoysandgames.ie/products/needoh-ginger-glowman",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "Lava Instant Slime",
           "url": "https://www.cogstoysandgames.ie/products/lava-instant-slime",
-          "status": "out_of_stock",
-          "last_confirmed_status": "out_of_stock"
-        },
-        {
-          "name": "Super NeeDoh Ripples",
-          "url": "https://www.cogstoysandgames.ie/products/super-needoh-ripples",
-          "status": "out_of_stock",
-          "last_confirmed_status": "out_of_stock"
-        },
-        {
-          "name": "NeeDoh Dig It Pig",
-          "url": "https://www.cogstoysandgames.ie/products/needoh-dig-it-pig",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "Nice Cube Needoh",
           "url": "https://www.cogstoysandgames.ie/products/nice-cube-needoh",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "Super Nee Doh",
           "url": "https://www.cogstoysandgames.ie/products/super-nee-doh",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "Colour Changing Nee Doh",
           "url": "https://www.cogstoysandgames.ie/products/colour-changing-nee-doh",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -1894,6 +1894,126 @@
       "products": [
         {
           "name": "schylling sensorischer squish der in der sonne seine farbe ndert mello mallo needoh",
+          "url": "https://tublu.at/products/schylling-sensorischer-squish-der-in-der-sonne-seine-farbe-ndert-mello-mallo-needoh?_pos=1&_sid=0ccdf9d67&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "NeeDoh - AUSVERKAUFT",
+          "url": "https://tublu.at/products/schylling-sensorischer-knete-glowy-ghost-needoh?_pos=2&_sid=0ccdf9d67&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "NeeDoh - AUSVERKAUFT",
+          "url": "https://tublu.at/products/schylling-sensorischer-knete-funky-pup-needoh?_pos=3&_sid=0ccdf9d67&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "NeeDoh - AUSVERKAUFT",
+          "url": "https://tublu.at/products/schylling-sensorischer-knete-groovy-fruit-needoh?_pos=4&_sid=0ccdf9d67&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "NeeDoh - AUSVERKAUFT",
+          "url": "https://tublu.at/products/schylling-sensorischer-knete-super-needoh-ripples?_pos=5&_sid=0ccdf9d67&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "NeeDoh - AUSVERKAUFT",
+          "url": "https://tublu.at/products/schylling-adventskalender-needoh-set-mit-24-bunten-knautschb-llen?_pos=6&_sid=0ccdf9d67&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "NeeDoh - AUSVERKAUFT",
+          "url": "https://tublu.at/products/schylling-sensorischer-knete-gumdrop-needoh?_pos=7&_sid=0ccdf9d67&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "NeeDoh - AUSVERKAUFT",
+          "url": "https://tublu.at/products/schylling-sensorischer-knete-nice-berg-needoh?_pos=8&_sid=0ccdf9d67&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "NeeDoh - AUSVERKAUFT",
+          "url": "https://tublu.at/products/schylling-sensorischer-knete-dream-drop-needoh?_pos=9&_sid=0ccdf9d67&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "Needoh Stressball Fidget Spielzeug - Snow Ball Crunch",
+          "url": "https://tublu.at/products/schylling-sensorischer-knete-snow-ball-crunch?_pos=10&_sid=0ccdf9d67&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "NeeDoh - AUSVERKAUFT",
+          "url": "https://tublu.at/products/schylling-sensorischer-knete-groovy-shroom-needoh?_pos=11&_sid=0ccdf9d67&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "NeeDoh - AUSVERKAUFT",
+          "url": "https://tublu.at/products/schylling-sensorischer-knetball-color-changing-needoh?_pos=12&_sid=0ccdf9d67&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "NeeDoh - AUSVERKAUFT",
+          "url": "https://tublu.at/products/schylling-sinnliches-quetschen-nice-ice-baby-needoh?_pos=13&_sid=0ccdf9d67&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "NeeDoh - AUSVERKAUFT",
+          "url": "https://tublu.at/products/schylling-sensorischer-knete-dig-it-pig-needoh?_pos=14&_sid=0ccdf9d67&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "NeeDoh - AUSVERKAUFT",
+          "url": "https://tublu.at/products/schylling-sensorischer-knete-klassischer-needoh?_pos=15&_sid=0ccdf9d67&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "NeeDoh - AUSVERKAUFT",
+          "url": "https://tublu.at/products/schylling-sensorischer-knete-marbleez-needoh?_pos=16&_sid=0ccdf9d67&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "NeeDoh - AUSVERKAUFT",
+          "url": "https://tublu.at/products/schylling-sensorischer-stressball-snow-globe-needoh?_pos=17&_sid=0ccdf9d67&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "NeeDoh - AUSVERKAUFT",
+          "url": "https://tublu.at/products/schylling-sensorischer-knete-glow-in-the-dark-needoh-asst?_pos=18&_sid=0ccdf9d67&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "NeeDoh - AUSVERKAUFT",
+          "url": "https://tublu.at/products/schylling-sensorischer-knete-rainbow-teenie-needoh-6-stueck?_pos=19&_sid=0ccdf9d67&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "NeeDoh - AUSVERKAUFT",
+          "url": "https://tublu.at/products/schylling-sensorischer-knete-nice-cube-needoh?_pos=20&_sid=0ccdf9d67&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "NeeDoh - AUSVERKAUFT",
+          "url": "https://tublu.at/products/schylling-sensorischer-knete-jack-glow-lantern-needoh?_pos=21&_sid=0ccdf9d67&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "NeeDoh - AUSVERKAUFT",
+          "url": "https://tublu.at/products/schylling-sensorischer-knetball-stickums-needoh?_pos=22&_sid=0ccdf9d67&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "NeeDoh - AUSVERKAUFT",
+          "url": "https://tublu.at/products/schylling-sensorischer-knetball-gobs-of-globs-needoh?_pos=23&_sid=0ccdf9d67&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "NeeDoh - AUSVERKAUFT",
+          "url": "https://tublu.at/products/schylling-sensorik-knautschball-squishy-reindeer-needoh?_pos=24&_sid=0ccdf9d67&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "schylling sensorischer squish der in der sonne seine farbe ndert mello mallo needoh",
           "url": "https://tublu.at/products/schylling-sensorischer-squish-der-in-der-sonne-seine-farbe-ndert-mello-mallo-needoh?_pos=1&_sid=dddb3eb7f&_ss=r",
           "status": "unknown"
         },
@@ -2368,139 +2488,139 @@
         {
           "name": "Needoh Nice Berg Swirl - Giant Marbled Fidget Cube, Squishy Toy Cubes For Kids",
           "url": "https://kenblack.ie/products/needoh-nice-berg-swirl-giant-marbled-fidget-cube-squishy-toy-cubes-for-kids",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "Needoh Nice Ice Baby Teenie Multipack - Fidget Cube Toys, Kids Sensory Ice Cubes",
           "url": "https://kenblack.ie/products/needoh-nice-ice-baby-teenie-multipack-fidget-cube-toys-kids-sensory-ice-cubes",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "Needoh Nice Berg Glitter & Glow Squishy Toy Cube, Big Glow In The Dark Fidget",
           "url": "https://kenblack.ie/products/needoh-nice-berg-glitter-glow-squishy-toy-cube-big-glow-in-the-dark-fidget",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "Needoh Jelly Squish - Stretchy Jellyfish Toy With Glitter Filling, Sensory Toys",
           "url": "https://kenblack.ie/products/needoh-jelly-squish-stretchy-jellyfish-toy-with-glitter-filling-sensory-toys",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "Needoh Nice Cream Cone Assortment",
           "url": "https://kenblack.ie/products/needoh-nice-cream-cone",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "Needoh - Dream Drop",
           "url": "https://kenblack.ie/products/needoh-dream-drop",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "Needoh - Gumdrop",
           "url": "https://kenblack.ie/products/needoh-gumdrop",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "Needoh Nice Cube Swirl Fidget Toy Assortment",
           "url": "https://kenblack.ie/products/needoh-nice-cube-swirl-fidget-toy-assortment",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "Needoh Nice-Icicle Ice Sensory Squish Toy",
           "url": "https://kenblack.ie/products/needoh-nice-icicle-ice-sensory-squish-toy",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "Needoh Jelly Hops Scented Bunny Squishy Fidget Toys",
           "url": "https://kenblack.ie/products/needoh-jelly-hops-scented-bunny-squishy-fidget-toys",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "Needoh Mello Mallo Squishy Colour-Changing Marshmallow Fidget Toy",
           "url": "https://kenblack.ie/products/needoh-mello-mallo-squishy-colour-changing-marshmallow-fidget-toy",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "Needoh Sugar Skull Cats Squishy Fidget Toy Assortment",
           "url": "https://kenblack.ie/products/needoh-sugar-skull-cats-squishy-fidget-toy-assortment",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "Glow In The Dark Nee-Doh Assortment",
           "url": "https://kenblack.ie/products/glow-in-the-dark-nee-doh-assortment",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "NeeDoh Teenie Hot Shots Fidget Toy 4 Pack",
           "url": "https://kenblack.ie/products/needoh-teenie-hot-shots-fidget-toy-4-pack",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "NeeDoh Peace O'Cake Fidget Toy Assortment",
           "url": "https://kenblack.ie/products/needoh-peace-ocake-fidget-toy-assortment",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "NeeDoh Fuzz Ball Flower Power Fidget Toy Assortment",
           "url": "https://kenblack.ie/products/needoh-fuzz-ball-flower-power-fidget-toy-assortment",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "Needoh The Groovy Glob Fidget Toy Assortment",
           "url": "https://kenblack.ie/products/needoh-the-groovy-glob-fidget-toy-assortment",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "Needoh Colour Change Fidget Toy Assortment",
           "url": "https://kenblack.ie/products/needoh-colour-change-fidget-toy-assortment",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "Needoh Teenie 3 Pack Assortment",
           "url": "https://kenblack.ie/products/needoh-teenie-3-pack-assortment",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "Needoh Teenies Single Assortment",
           "url": "https://kenblack.ie/products/needoh-teenies-single-assortment",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "Needoh Hot Shots Football Assortment",
           "url": "https://kenblack.ie/products/needoh-hot-shots-football-assortment",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "Needoh Sploot Splat Fidget Toy Assortment",
           "url": "https://kenblack.ie/products/needoh-sploot-splat-fidget-toy-assortment",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "Needoh Rainbow Teenie 6 Pack",
           "url": "https://kenblack.ie/products/needoh-rainbow-teenie-6-pack",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
@@ -2932,6 +3052,66 @@
       "name": "MiniCool",
       "country": "🇵🇹 Portugal",
       "products": [
+        {
+          "name": "needoh cubo de gelo roxo",
+          "url": "https://minicool.pt/products/needoh-cubo-de-gelo-roxo?_pos=1&_sid=158a706d5&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "needoh bola que brilha no escuro laranja",
+          "url": "https://minicool.pt/products/needoh-bola-que-brilha-no-escuro-laranja?_pos=2&_sid=158a706d5&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "needoh fruta maravilhosa",
+          "url": "https://minicool.pt/products/needoh-fruta-maravilhosa?_pos=3&_sid=158a706d5&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "needoh medusa",
+          "url": "https://minicool.pt/products/needoh-medusa?_pos=4&_sid=158a706d5&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "needoh conjunto 3 gatinhos verde laranja rosa",
+          "url": "https://minicool.pt/products/needoh-conjunto-3-gatinhos-verde-laranja-rosa?_pos=5&_sid=158a706d5&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "needoh bola peluda velvet rosa",
+          "url": "https://minicool.pt/products/needoh-bola-peluda-velvet-rosa?_pos=6&_sid=158a706d5&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "needoh cubo de gelo rosa",
+          "url": "https://minicool.pt/products/needoh-cubo-de-gelo-rosa?_pos=7&_sid=158a706d5&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "needoh dream drop sensorial",
+          "url": "https://minicool.pt/products/needoh-dream-drop-sensorial?_pos=8&_sid=158a706d5&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "needoh booper",
+          "url": "https://minicool.pt/products/needoh-booper?_pos=9&_sid=158a706d5&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "needoh cubo de gelo azul",
+          "url": "https://minicool.pt/products/needoh-cubo-de-gelo-azul?_pos=10&_sid=158a706d5&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "needoh atomica",
+          "url": "https://minicool.pt/products/needoh-atomica?_pos=11&_sid=158a706d5&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "needoh bola muda de cor azul rosa",
+          "url": "https://minicool.pt/products/needoh-bola-muda-de-cor-azul-rosa?_pos=12&_sid=158a706d5&_ss=r",
+          "status": "unknown"
+        },
         {
           "name": "needoh cubo de gelo roxo",
           "url": "https://minicool.pt/products/needoh-cubo-de-gelo-roxo?_pos=1&_sid=58af267df&_ss=r",
@@ -3925,6 +4105,101 @@
       "products": [
         {
           "name": "NeeDoh - \" class=\"productitem--image-alternate\" > \" class=\"productitem--image-primary\" > Sold out",
+          "url": "https://www.booghe.co.uk/products/needoh-dream-drop-fidget-toy-styles-vary?_pos=20&_sid=7e2aa450f&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "NeeDoh - \" class=\"productitem--image-alternate\" > \" class=\"productitem--image-primary\" > Sold out",
+          "url": "https://www.booghe.co.uk/products/mello-mallo-needoh-12?_pos=21&_sid=7e2aa450f&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "NeeDoh - \" class=\"productitem--image-alternate\" > \" class=\"productitem--image-primary\" > Sold out",
+          "url": "https://www.booghe.co.uk/products/needoh-booper-12?_pos=22&_sid=7e2aa450f&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "NeeDoh Snow Ball Crunch Fidget Toy",
+          "url": "https://www.booghe.co.uk/products/snow-ball-crunch-fidget-toy?_pos=23&_sid=7e2aa450f&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "NeeDoh - \" class=\"productitem--image-alternate\" > \" class=\"productitem--image-primary\" > Sold out",
+          "url": "https://www.booghe.co.uk/products/polar-glow-penguin-needoh-12?_pos=24&_sid=7e2aa450f&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "NeeDoh - \" class=\"productitem--image-alternate\" > \" class=\"productitem--image-primary\" > Sold out",
+          "url": "https://www.booghe.co.uk/products/teenie-needoh-fidget-toy?_pos=25&_sid=7e2aa450f&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "NeeDoh - \" class=\"productitem--image-alternate\" > \" class=\"productitem--image-primary\" > Sold out",
+          "url": "https://www.booghe.co.uk/products/niceberg-needoh-6?_pos=26&_sid=7e2aa450f&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "NeeDoh - \" class=\"productitem--image-alternate\" > \" class=\"productitem--image-primary\" > Sold out",
+          "url": "https://www.booghe.co.uk/products/rainboh-teenie-needoh-fidget-toy?_pos=27&_sid=7e2aa450f&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "NeeDoh - \" class=\"productitem--image-alternate\" > \" class=\"productitem--image-primary\" > Sold out",
+          "url": "https://www.booghe.co.uk/products/ginger-glowman-needoh-12?_pos=28&_sid=7e2aa450f&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "NeeDoh - \" class=\"productitem--image-alternate\" > \" class=\"productitem--image-primary\" > Sold out",
+          "url": "https://www.booghe.co.uk/products/panic-pete-needoh-12?_pos=29&_sid=7e2aa450f&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "NeeDoh - \" class=\"productitem--image-alternate\" > \" class=\"productitem--image-primary\" > Sold out",
+          "url": "https://www.booghe.co.uk/products/teenie-jack-glow-lanterns-needoh-12?_pos=30&_sid=7e2aa450f&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "NeeDoh - \" class=\"productitem--image-alternate\" > \" class=\"productitem--image-primary\" > Sold out",
+          "url": "https://www.booghe.co.uk/products/needoh-12?_pos=31&_sid=7e2aa450f&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "NeeDoh - \" class=\"productitem--image-alternate\" > \" class=\"productitem--image-primary\" > Sold out",
+          "url": "https://www.booghe.co.uk/products/color-change-nee-doh-ball?_pos=32&_sid=7e2aa450f&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "NeeDoh - \" class=\"productitem--image-alternate\" > \" class=\"productitem--image-primary\" > Sold out",
+          "url": "https://www.booghe.co.uk/products/jack-glow-lantern-needoh-12?_pos=33&_sid=7e2aa450f&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "NeeDoh - \" class=\"productitem--image-alternate\" > \" class=\"productitem--image-primary\" > Sold out",
+          "url": "https://www.booghe.co.uk/products/sploot-splat-needoh-12?_pos=34&_sid=7e2aa450f&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "NeeDoh - \" class=\"productitem--image-alternate\" > \" class=\"productitem--image-primary\" > Sold out",
+          "url": "https://www.booghe.co.uk/products/nice-cube-swirl-needoh-12?_pos=35&_sid=7e2aa450f&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "NeeDoh - \" class=\"productitem--image-alternate\" > \" class=\"productitem--image-primary\" > Sold out",
+          "url": "https://www.booghe.co.uk/products/schylling-s-teenie-needoh-cool-cats-fidget-toy?_pos=36&_sid=7e2aa450f&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "NeeDoh - \" class=\"productitem--image-alternate\" > \" class=\"productitem--image-primary\" > Sold out",
+          "url": "https://www.booghe.co.uk/products/swirl-needoh-fidget-toy-styles-vary?_pos=37&_sid=7e2aa450f&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "NeeDoh - \" class=\"productitem--image-alternate\" > \" class=\"productitem--image-primary\" > Sold out",
+          "url": "https://www.booghe.co.uk/products/teenie-singles-nice-ice-baby-needoh-48?_pos=38&_sid=7e2aa450f&_ss=r",
+          "status": "unknown"
+        },
+        {
+          "name": "NeeDoh - \" class=\"productitem--image-alternate\" > \" class=\"productitem--image-primary\" > Sold out",
           "url": "https://www.booghe.co.uk/products/needoh-dream-drop-fidget-toy-styles-vary?_pos=20&_sid=fe1cc0475&_ss=r",
           "status": "unknown"
         },
@@ -4751,49 +5026,49 @@
         {
           "name": "NeeDoh Dream Drop Squishy Fidget Toy Various Colours",
           "url": "https://lulabug.ie/products/needoh-dream-drop-squishy-fidget-toy-various-colours",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "NeeDoh Gumdrop Squishy Fidget Toy Various Colours",
           "url": "https://lulabug.ie/products/needoh-gumdrop",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "NeeDoh Nice Cube Squishy Fidget Toy Various Colours",
           "url": "https://lulabug.ie/products/needoh-nice-cube-squishy-fidget-toy-various-colours",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "NeeDoh Glow In The Dark Squishy Fidget Toy Various Colours",
           "url": "https://lulabug.ie/products/needoh-glow-in-the-dark",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "NeeDoh Marbleez Squishy Fidget Toy",
           "url": "https://lulabug.ie/products/needoh-marbleez-squishy-fidget-toy-assorted-colours",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "NeeDoh Colour Changing Squishy Fidget Toy Various Colours",
           "url": "https://lulabug.ie/products/needoh-colour-changing",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "NeeDoh Fuzz Ball Squishy Fidget Toy Various Colours",
           "url": "https://lulabug.ie/products/needoh-fuzz-ball-assorted-colours",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         },
         {
           "name": "Needoh Candy Swirl Nice Cube",
           "url": "https://lulabug.ie/products/needoh-nice-cube-candy-swirl",
-          "status": "out_of_stock",
+          "status": "unknown",
           "last_confirmed_status": "out_of_stock"
         }
       ]
